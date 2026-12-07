@@ -1,0 +1,384 @@
+{
+  "fixtureVersion": 1,
+  "kind": "source-derived",
+  "liveCapture": false,
+  "sourceCommit": "e5ece871ea88789e4dc5779931810244beb117bb",
+  "sources": [
+    {
+      "path": "packages/sdk/src/oa_sdk/api/person/_constants.py",
+      "sha256": "f8f84f3f5f319bcbb03ba7238c950437d469e5b29ecd6c00d45e4fb70a8c6217"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/person/service.py",
+      "sha256": "64e8e371ad7957cd6bcaabed3a9dcc1255bdc369fe37bee91095835a5eb39dd3"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/person/models.py",
+      "sha256": "f8576ee213b9ed897b06f038493bcebca111c15e613cdb10a3bd90d5dc6b3962"
+    },
+    {
+      "path": "skill/common/oa-shared/references/identity.md",
+      "sha256": "a1c9127c654d203f02c849f4bef8f97e3eaa52ee514eb69f04d94216dea1fe5b"
+    }
+  ],
+  "notes": [
+    "Person IDs and names are synthetic. A successful lookup proves record existence only."
+  ],
+  "cases": [
+    {
+      "name": "exact-by-id",
+      "request": {
+        "method": "POST",
+        "path": "/api/hrm/restful/queryEmployee",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "ids": [
+            "90001"
+          ],
+          "current": 1,
+          "pageSize": 100,
+          "returnFieldList": [
+            "id",
+            "username",
+            "department"
+          ]
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "current": 1,
+            "pageSize": 100,
+            "total": 1,
+            "data": [
+              {
+                "id": "90001",
+                "username": "样例员工甲",
+                "user_id": "99001"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "name-page-one-fuzzy-matches",
+      "request": {
+        "method": "POST",
+        "path": "/api/hrm/restful/queryEmployee",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "nameLikeList": [
+            "样例员工甲"
+          ],
+          "current": 1,
+          "pageSize": 2
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "current": 1,
+            "pageSize": 2,
+            "total": 3,
+            "data": [
+              {
+                "id": "90002",
+                "username": "样例员工甲邻",
+                "user_id": "99002"
+              },
+              {
+                "id": "90003",
+                "username": "样例员工甲邻二"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "name-page-two-exact-match",
+      "request": {
+        "method": "POST",
+        "path": "/api/hrm/restful/queryEmployee",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "nameLikeList": [
+            "样例员工甲"
+          ],
+          "current": 2,
+          "pageSize": 2
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "current": 2,
+            "pageSize": 2,
+            "total": 3,
+            "data": [
+              {
+                "id": "90001",
+                "username": "样例员工甲",
+                "user_id": "99001"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "no-exact-match",
+      "request": {
+        "method": "POST",
+        "path": "/api/hrm/restful/queryEmployee",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "nameLikeList": [
+            "样例员工甲"
+          ],
+          "current": 1,
+          "pageSize": 2
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "current": 1,
+            "pageSize": 2,
+            "total": 1,
+            "data": [
+              {
+                "id": "90002",
+                "username": "样例员工甲邻",
+                "user_id": "99002"
+              }
+            ]
+          }
+        }
+      },
+      "expect": "operator-not-found"
+    },
+    {
+      "name": "duplicate-original-candidate",
+      "request": {
+        "method": "POST",
+        "path": "/api/hrm/restful/queryEmployee",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "nameLikeList": [
+            "样例员工甲"
+          ],
+          "current": 1,
+          "pageSize": 2
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "current": 1,
+            "pageSize": 2,
+            "total": 2,
+            "data": [
+              {
+                "id": "90001",
+                "username": "样例员工甲",
+                "user_id": "99001"
+              },
+              {
+                "id": "90001",
+                "username": "样例员工甲",
+                "user_id": "99001"
+              }
+            ]
+          }
+        }
+      },
+      "expect": "operator-ambiguous"
+    },
+    {
+      "name": "duplicate-id-on-different-name",
+      "request": {
+        "method": "POST",
+        "path": "/api/hrm/restful/queryEmployee",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "nameLikeList": [
+            "样例员工甲"
+          ],
+          "current": 1,
+          "pageSize": 2
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "current": 1,
+            "pageSize": 2,
+            "total": 2,
+            "data": [
+              {
+                "id": "90001",
+                "username": "样例员工甲",
+                "user_id": "99001"
+              },
+              {
+                "id": "90001",
+                "username": "样例员工甲邻",
+                "user_id": "99002"
+              }
+            ]
+          }
+        }
+      },
+      "expect": "invalid-operator-id"
+    },
+    {
+      "name": "blank-id-unique-name",
+      "request": {
+        "method": "POST",
+        "path": "/api/hrm/restful/queryEmployee",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "nameLikeList": [
+            "样例员工甲"
+          ],
+          "current": 1,
+          "pageSize": 2
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "current": 1,
+            "pageSize": 2,
+            "total": 1,
+            "data": [
+              {
+                "id": " ",
+                "username": "样例员工甲",
+                "user_id": "99001"
+              }
+            ]
+          }
+        }
+      },
+      "expect": "invalid-operator-id"
+    },
+    {
+      "name": "zero-matches",
+      "request": {
+        "method": "POST",
+        "path": "/api/hrm/restful/queryEmployee",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "nameLikeList": [
+            "样例员工甲"
+          ],
+          "current": 1,
+          "pageSize": 2
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "current": 1,
+            "pageSize": 2,
+            "total": 0,
+            "data": []
+          }
+        }
+      },
+      "expect": "operator-not-found"
+    },
+    {
+      "name": "page-short-before-total",
+      "request": {
+        "method": "POST",
+        "path": "/api/hrm/restful/queryEmployee",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "nameLikeList": [
+            "样例员工甲"
+          ],
+          "current": 1,
+          "pageSize": 2
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "current": 1,
+            "pageSize": 2,
+            "total": 3,
+            "data": []
+          }
+        }
+      },
+      "expect": "incomplete-pagination"
+    }
+  ]
+}

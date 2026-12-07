@@ -1,0 +1,172 @@
+{
+  "fixtureVersion": 1,
+  "kind": "source-derived",
+  "liveCapture": false,
+  "sourceCommit": "e5ece871ea88789e4dc5779931810244beb117bb",
+  "sources": [
+    {
+      "path": "packages/sdk/src/oa_sdk/api/workflow/_constants.py",
+      "sha256": "5e5f87c7869b680fd18ed39572cf81c75f4ba246aeff3904cde47bf1dface4a5"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/workflow/service.py",
+      "sha256": "b2f44db2ed8fabbdabf2fb6c12f111ad57e7980d99817ff14706e205919bb105"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/workflow/models.py",
+      "sha256": "96b2c0b6e379a9087f674442a505f8e2b9bbc6a4becebf36df2fca5c37cf05da"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/_workflow_snapshot.py",
+      "sha256": "3934614383317320c2b91754e906f8b339c350cc91c5758abfe465e727d1dc36"
+    },
+    {
+      "path": "packages/sdk/tests/api/workflow/test_service.py",
+      "sha256": "770593f064312c9a1e35eb57a1533501ae25cdc48c658b72c39cbd276589390c"
+    }
+  ],
+  "notes": [
+    "requestId values above MAX_SAFE_INTEGER intentionally exercise lossless handling. No pagination total is assumed for the todo list response."
+  ],
+  "cases": [
+    {
+      "name": "todo-rows",
+      "request": {
+        "method": "POST",
+        "path": "/api/workflow/list/paService/v1/getToDoWorkflowRequestList",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "userid": 90001,
+          "pageNo": 1,
+          "pageSize": 2
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": [
+            {
+              "requestId": "9007199254740993",
+              "requestName": "样例待办"
+            },
+            {
+              "requestId": "9007199254740997",
+              "requestName": "样例待办二"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "todo-empty",
+      "request": {
+        "method": "POST",
+        "path": "/api/workflow/list/paService/v1/getToDoWorkflowRequestList",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "userid": 90001,
+          "pageNo": 2,
+          "pageSize": 2
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": []
+        }
+      }
+    },
+    {
+      "name": "detail-summary-input",
+      "request": {
+        "method": "GET",
+        "path": "/api/fna/workflow/core/paService/v1/getWorkflowRequest",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN",
+          "userid": "90001",
+          "requestId": "9007199254740993"
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "workflowBaseInfo": {
+              "requestId": "9007199254740993",
+              "workflowId": "9007199254740995",
+              "flowStatus": {
+                "code": "6",
+                "desc": "待提交"
+              }
+            },
+            "formData": {
+              "dataDetails": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "detail-access-denied",
+      "request": {
+        "method": "GET",
+        "path": "/api/fna/workflow/core/paService/v1/getWorkflowRequest",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN",
+          "userid": "90001",
+          "requestId": "9007199254740993"
+        }
+      },
+      "response": {
+        "httpStatus": 403,
+        "body": {
+          "message": {
+            "errcode": "FIXTURE_DENIED",
+            "errmsg": "fixture denial"
+          }
+        }
+      }
+    },
+    {
+      "name": "detail-invalid-shape",
+      "request": {
+        "method": "GET",
+        "path": "/api/fna/workflow/core/paService/v1/getWorkflowRequest",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN",
+          "userid": "90001",
+          "requestId": "9007199254740993"
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "unexpected": "fixture"
+          }
+        }
+      },
+      "expect": "protocol-error"
+    }
+  ]
+}

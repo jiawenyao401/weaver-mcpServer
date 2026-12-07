@@ -1,0 +1,397 @@
+{
+  "formId": "1253299138274254854",
+  "fields": [
+    {
+      "fieldId": "1253299610586439685",
+      "dataKey": "sqr",
+      "componentKey": "Employee",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1253299610586439688",
+      "dataKey": "ccsy",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1253333128561549313",
+      "dataKey": "khyx",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1253333128561549314",
+      "dataKey": "yxzh",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1253299610586439687",
+      "dataKey": "sqrq",
+      "componentKey": "DateComponent",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1253299885531455489",
+      "dataKey": "skzhxx",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1257755944102051841",
+      "dataKey": "yskm",
+      "componentKey": "RelateBrowser",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1257756446579671040",
+      "dataKey": "fycdzt",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1261248478487396357",
+      "dataKey": "sqdw",
+      "componentKey": "Subcompany",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1253299610586439686",
+      "dataKey": "sqbm",
+      "componentKey": "Department",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1271135965534199813",
+      "dataKey": "ccddx",
+      "componentKey": "City",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1271135965534199814",
+      "dataKey": "ddddx",
+      "componentKey": "City",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1276692845840220160",
+      "dataKey": "xmmc",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1279396364596551681",
+      "dataKey": "xmzys",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1279396364596551682",
+      "dataKey": "xmysyys",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1279396364596551683",
+      "dataKey": "xmsyys",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1253299610586439689",
+      "dataKey": "bxze",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1279396364596551680",
+      "dataKey": "xgxm",
+      "componentKey": "Ebuilder",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1261490955110727682",
+      "dataKey": "xgfj",
+      "componentKey": "FileComponent",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1261248478487396359"
+    },
+    {
+      "fieldId": "1302769739714297858",
+      "dataKey": "mdd",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1297967841852219392",
+      "dataKey": "gmf",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1261248478487396359"
+    },
+    {
+      "fieldId": "1253299885531455490",
+      "dataKey": "fj",
+      "componentKey": "FileComponent",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1253300877710843916",
+      "dataKey": "ccts",
+      "componentKey": "NumberComponent",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253300877710843917",
+      "dataKey": "mtbt",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253300877710843918",
+      "dataKey": "btje",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1310207854374641664",
+      "dataKey": "fjml",
+      "componentKey": "Select",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    },
+    {
+      "fieldId": "1253299885531455493",
+      "dataKey": "ccr",
+      "componentKey": "Employee",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253300757384650752",
+      "dataKey": "cfsj",
+      "componentKey": "DateComponent",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253300757384650753",
+      "dataKey": "cfdd",
+      "componentKey": "City",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253300757384650755",
+      "dataKey": "dddd",
+      "componentKey": "City",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253300877710843914",
+      "dataKey": "djzs",
+      "componentKey": "NumberComponent",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253300877710843915",
+      "dataKey": "je",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253300757384650754",
+      "dataKey": "ddsj",
+      "componentKey": "DateComponent",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253300757384650756",
+      "dataKey": "jtgj",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253301307157241865",
+      "dataKey": "snjtf",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1261249637910462469",
+      "dataKey": "fpje",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1261248478487396359"
+    },
+    {
+      "fieldId": "1261490955110727680",
+      "dataKey": "fysm",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1261248478487396359"
+    },
+    {
+      "fieldId": "1266384292806893592",
+      "dataKey": "skr",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1266384292806893591"
+    },
+    {
+      "fieldId": "1266384292806893593",
+      "dataKey": "khyx",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1266384292806893591"
+    },
+    {
+      "fieldId": "1266384292806893594",
+      "dataKey": "yxzh",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1266384292806893591"
+    },
+    {
+      "fieldId": "1266384292806893595",
+      "dataKey": "fkje",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1266384292806893591"
+    },
+    {
+      "fieldId": "1253301307157241864",
+      "dataKey": "zsf",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253301307157241866",
+      "dataKey": "qtje",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253301307157241867",
+      "dataKey": "hj",
+      "componentKey": "Money",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1253301307157241868",
+      "dataKey": "tssm",
+      "componentKey": "Text",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1253299885531455491"
+    },
+    {
+      "fieldId": "1261248478487396360",
+      "dataKey": "scfp",
+      "componentKey": "EinvoiceComponent",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1261248478487396359"
+    },
+    {
+      "fieldId": "1261248478487396361",
+      "dataKey": "fprq",
+      "componentKey": "DateComponent",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1261248478487396359"
+    },
+    {
+      "fieldId": "1261490955110727681",
+      "dataKey": "xglc",
+      "componentKey": "Workflow",
+      "required": false,
+      "deleted": false,
+      "subFormId": "1261248478487396359"
+    },
+    {
+      "fieldId": "1274903884402851842",
+      "dataKey": "xglc",
+      "componentKey": "Workflow",
+      "required": false,
+      "deleted": false,
+      "subFormId": "-1"
+    }
+  ]
+}

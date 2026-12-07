@@ -1,0 +1,1286 @@
+{
+  "fixtureVersion": 1,
+  "kind": "source-derived",
+  "liveCapture": false,
+  "sourceCommit": "e5ece871ea88789e4dc5779931810244beb117bb",
+  "sources": [
+    {
+      "path": "apps/cli/src/oa_cli/home_travel.py",
+      "sha256": "a8d3353c2e11c58bafe249251ec4b7672c0c6594c810ffaaf8da0b4d9b1442f2"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/draft_flow.py",
+      "sha256": "e637c47cdaf892f4ad12993d6e1fa2232252b8d23ddc5031c7d596b83d868a87"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/travel_expense.py",
+      "sha256": "c884adbafecb5228990dc110246601916ecb4e0f84c75004223655b808fd0062"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/_summarize/invoice.py",
+      "sha256": "b8b5498c7a6714b5ae7ebc44998e424916ef094a307855a2dda52c1f79c84f29"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/invoice/_constants.py",
+      "sha256": "99f06e11fdd330b96dc636bd928ffc4c258b764156ffbd63a322571a9d3a0e24"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/invoice/service.py",
+      "sha256": "13c618bd9e6c3f7ba7d899426e3557cfc5bf1fa8a5e8b01e7141a5ab457e0226"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/invoice/models.py",
+      "sha256": "b2040253b75d3c09d83f3c01d8e4306bb75e340cfdeab041a8008ddd016defd2"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/workflow/_constants.py",
+      "sha256": "5e5f87c7869b680fd18ed39572cf81c75f4ba246aeff3904cde47bf1dface4a5"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/workflow/service.py",
+      "sha256": "b2f44db2ed8fabbdabf2fb6c12f111ad57e7980d99817ff14706e205919bb105"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/workflow/models.py",
+      "sha256": "96b2c0b6e379a9087f674442a505f8e2b9bbc6a4becebf36df2fca5c37cf05da"
+    },
+    {
+      "path": "skill/oa/oa-home-travel-expense/references/schema.md",
+      "sha256": "b5f1b52129e09bcb97ac14ce08f36ea225bd9e2c6bf9aad098f1e4347e8d08d8"
+    },
+    {
+      "path": "skill/oa/oa-home-travel-expense/references/form-data.md",
+      "sha256": "cc98284b209945a35bf2526eacab83af2e1bfa9f4dca0d6e5fde5dbcf384bdcf"
+    },
+    {
+      "path": "skill/oa/oa-home-travel-expense/references/form-data-examples.md",
+      "sha256": "7c4ce67c92dfe54557bb19a6f546eb02a9c4192fa8ab9b6e3579c36da6f9375c"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/_workflow_snapshot.py",
+      "sha256": "3934614383317320c2b91754e906f8b339c350cc91c5758abfe465e727d1dc36"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/draft_verification.py",
+      "sha256": "cf992b8ecf6f39659b49c1b9aeaf4ae6016e3b987494bc56dedd521c812f711c"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/cities.py",
+      "sha256": "6f0a9aacd3c59b0bfa28cc02907708b8efa0e463e5e110dfcad8ed5b20fc6262"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/travel_apply.py",
+      "sha256": "a7cf0ec4b317d653a02580f49d9bb9360b563b3520a942b1d3f929d34d555fba"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/person.py",
+      "sha256": "ceb07540a5a1de0436619c9ef713a42f98f28824529ea54c983474e4df7b99b7"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/person/_constants.py",
+      "sha256": "f8f84f3f5f319bcbb03ba7238c950437d469e5b29ecd6c00d45e4fb70a8c6217"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/person/service.py",
+      "sha256": "64e8e371ad7957cd6bcaabed3a9dcc1255bdc369fe37bee91095835a5eb39dd3"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/person/models.py",
+      "sha256": "f8576ee213b9ed897b06f038493bcebca111c15e613cdb10a3bd90d5dc6b3962"
+    }
+  ],
+  "template": {
+    "candidateOnly": true,
+    "name": "往返居住地费用报销",
+    "workflowId": "1290510326722355255",
+    "formId": "1253331513746121491",
+    "module": "workflow",
+    "fieldGroups": {
+      "main": {
+        "fields": [
+          {
+            "name": "申请人",
+            "fieldId": "1253331513746121564",
+            "dataKey": "sqr",
+            "type": "Employee",
+            "componentKey": "Employee",
+            "encoding": "dataOptions"
+          },
+          {
+            "name": "申请单位",
+            "fieldId": "1261546892588630022",
+            "dataKey": "sqdw",
+            "type": "SubCompany",
+            "componentKey": "Subcompany",
+            "encoding": "dataOptions"
+          },
+          {
+            "name": "申请部门",
+            "fieldId": "1253331513746121565",
+            "dataKey": "sqbm",
+            "type": "Department",
+            "componentKey": "Department",
+            "encoding": "dataOptions"
+          },
+          {
+            "name": "申请日期",
+            "fieldId": "1253331513746121566",
+            "dataKey": "sqrq",
+            "type": "Date",
+            "componentKey": "DateComponent",
+            "encoding": "content"
+          },
+          {
+            "name": "报销事由",
+            "fieldId": "1253331513746121567",
+            "dataKey": "ccsy",
+            "type": "Text",
+            "componentKey": "Text",
+            "encoding": "content"
+          },
+          {
+            "name": "报销总额",
+            "fieldId": "1253331513746121570",
+            "dataKey": "bxze",
+            "type": "Money",
+            "componentKey": "Money",
+            "encoding": "content"
+          },
+          {
+            "name": "附件",
+            "fieldId": "1253331513746121569",
+            "dataKey": "fj",
+            "type": "File",
+            "componentKey": "FileComponent",
+            "encoding": "dataOptions"
+          }
+        ]
+      },
+      "trips": {
+        "fields": [
+          {
+            "name": "报销人",
+            "fieldId": "1253331513746121586",
+            "dataKey": "ccr",
+            "type": "Employee",
+            "componentKey": "Employee",
+            "encoding": "dataOptions"
+          },
+          {
+            "name": "出发时间",
+            "fieldId": "1253331513746121571",
+            "dataKey": "cfsj",
+            "type": "Date",
+            "componentKey": "DateComponent",
+            "encoding": "content"
+          },
+          {
+            "name": "出发地点",
+            "fieldId": "1253331513746121572",
+            "dataKey": "cfdd",
+            "type": "City",
+            "componentKey": "City",
+            "encoding": "dataOptions"
+          },
+          {
+            "name": "到达时间",
+            "fieldId": "1253331513746121574",
+            "dataKey": "ddsj",
+            "type": "Date",
+            "componentKey": "DateComponent",
+            "encoding": "content"
+          },
+          {
+            "name": "居住地",
+            "fieldId": "1290510429809958913",
+            "dataKey": "jzd",
+            "type": "City",
+            "componentKey": "City",
+            "encoding": "dataOptions"
+          },
+          {
+            "name": "交通工具",
+            "fieldId": "1253331513746121575",
+            "dataKey": "jtgj",
+            "type": "Text",
+            "componentKey": "Text",
+            "encoding": "content"
+          },
+          {
+            "name": "单据张数",
+            "fieldId": "1253331513746121578",
+            "dataKey": "djzs",
+            "type": "Number",
+            "componentKey": "NumberComponent",
+            "encoding": "content"
+          },
+          {
+            "name": "金额",
+            "fieldId": "1253331513746121579",
+            "dataKey": "je",
+            "type": "Money",
+            "componentKey": "Money",
+            "encoding": "content"
+          },
+          {
+            "name": "其他金额",
+            "fieldId": "1253331513746121583",
+            "dataKey": "qtje",
+            "type": "Money",
+            "componentKey": "Money",
+            "encoding": "content"
+          },
+          {
+            "name": "合计",
+            "fieldId": "1253331513746121584",
+            "dataKey": "hj",
+            "type": "Money",
+            "componentKey": "Money",
+            "encoding": "content"
+          },
+          {
+            "name": "附件",
+            "fieldId": "1273440683525996545",
+            "dataKey": "fj",
+            "type": "File",
+            "componentKey": "FileComponent",
+            "encoding": "dataOptions"
+          },
+          {
+            "name": "特殊说明",
+            "fieldId": "1253331513746121585",
+            "dataKey": "tssm",
+            "type": "Text",
+            "componentKey": "Text",
+            "encoding": "content"
+          }
+        ],
+        "subFormId": "1253331513746121563"
+      },
+      "invoices": {
+        "fields": [
+          {
+            "name": "上传发票",
+            "fieldId": "1261538251147984899",
+            "dataKey": "scfp",
+            "type": "EInvoice",
+            "componentKey": "EinvoiceComponent",
+            "encoding": "dataOptions"
+          },
+          {
+            "name": "购买方",
+            "fieldId": "1298216086608240642",
+            "dataKey": "gmf",
+            "type": "Text",
+            "componentKey": "Text",
+            "encoding": "content"
+          },
+          {
+            "name": "发票日期",
+            "fieldId": "1261538251147984900",
+            "dataKey": "fprq",
+            "type": "Date",
+            "componentKey": "DateComponent",
+            "encoding": "content"
+          },
+          {
+            "name": "发票金额",
+            "fieldId": "1261538251147984901",
+            "dataKey": "fpje",
+            "type": "Money",
+            "componentKey": "Money",
+            "encoding": "content"
+          },
+          {
+            "name": "实报金额",
+            "fieldId": "1271869477153382401",
+            "dataKey": "sbje",
+            "type": "Money",
+            "componentKey": "Money",
+            "encoding": "content"
+          },
+          {
+            "name": "费用说明",
+            "fieldId": "1261538324246315034",
+            "dataKey": "fysm",
+            "type": "Text",
+            "componentKey": "Text",
+            "encoding": "content"
+          }
+        ],
+        "subFormId": "1261538251147984898"
+      },
+      "payments": {
+        "fields": [
+          {
+            "name": "收款人",
+            "fieldId": "1266387299376275466",
+            "dataKey": "skr",
+            "type": "Text",
+            "componentKey": "Text",
+            "encoding": "content"
+          },
+          {
+            "name": "开户银行",
+            "fieldId": "1266387299376275467",
+            "dataKey": "khyx",
+            "type": "Text",
+            "componentKey": "Text",
+            "encoding": "content"
+          },
+          {
+            "name": "银行账号",
+            "fieldId": "1266387299376275468",
+            "dataKey": "yxzh",
+            "type": "Text",
+            "componentKey": "Text",
+            "encoding": "content"
+          },
+          {
+            "name": "付款金额",
+            "fieldId": "1266387299376275469",
+            "dataKey": "fkje",
+            "type": "Money",
+            "componentKey": "Money",
+            "encoding": "content"
+          }
+        ],
+        "subFormId": "1266387299376275465"
+      }
+    }
+  },
+  "notes": [
+    "Only template metadata IDs come from source. All actor, request, file, invoice, city and payment values are fictional.",
+    "Upload parts are descriptions rather than bytes; FIXTURE_* values are placeholders, not usable OA credentials or bank data.",
+    "The confirmed target template, OCR flag, readback status and ACL remain live acceptance gates."
+  ],
+  "cases": [
+    {
+      "name": "applicant-context-person",
+      "request": {
+        "method": "GET",
+        "path": "/user/v3/get",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN",
+          "userid": "90001"
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "user": {
+            "id": "90001",
+            "username": "样例员工甲",
+            "department": "90012"
+          }
+        }
+      }
+    },
+    {
+      "name": "applicant-context-department",
+      "request": {
+        "method": "POST",
+        "path": "/api/hrm/restful/queryOrg",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "ids": [
+            90012
+          ],
+          "containExtend": true,
+          "loadAllChilds": false,
+          "current": 1,
+          "pageSize": 20
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "current": 1,
+            "total": 1,
+            "pageSize": 20,
+            "data": [
+              {
+                "id": "90012",
+                "name": "样例部门",
+                "subcompanyid": "90011"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "applicant-context-company",
+      "request": {
+        "method": "POST",
+        "path": "/api/hrm/restful/queryOrg",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "ids": [
+            90011
+          ],
+          "containExtend": true,
+          "loadAllChilds": false,
+          "current": 1,
+          "pageSize": 20
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "current": 1,
+            "total": 1,
+            "pageSize": 20,
+            "data": [
+              {
+                "id": "90011",
+                "name": "样例单位"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "ordinary-attachment-upload",
+      "request": {
+        "method": "POST",
+        "path": "/api/file/v2/common/upload",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "headers": {
+          "tenantKey": "FIXTURE_TENANT"
+        },
+        "multipart": {
+          "module": "document",
+          "name": "fixture.pdf",
+          "userid": "90001",
+          "file": {
+            "filename": "fixture.pdf",
+            "contentType": "application/pdf",
+            "fixtureOnly": true
+          }
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "fileid": "90013",
+            "name": "fixture.pdf",
+            "extName": "pdf"
+          }
+        }
+      }
+    },
+    {
+      "name": "invoice-upload",
+      "request": {
+        "method": "POST",
+        "path": "/api/inc/file/v1/uploadFileSpilit",
+        "headers": {
+          "tenantKey": "FIXTURE_TENANT"
+        },
+        "multipart": {
+          "access_token": "FIXTURE_ACCESS_TOKEN",
+          "userid": "90001",
+          "ocr": "1",
+          "file": {
+            "filename": "fixture.pdf",
+            "contentType": "application/pdf",
+            "fixtureOnly": true
+          }
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "id": "90019",
+            "fileType": "pdf",
+            "ocrMap": "FIXTURE_OCR_MAP"
+          }
+        }
+      }
+    },
+    {
+      "name": "saved-invoice-ocr",
+      "request": {
+        "method": "POST",
+        "path": "/api/inc/biz/v1/ocr",
+        "headers": {
+          "tenantKey": "FIXTURE_TENANT"
+        },
+        "json": {
+          "access_token": "FIXTURE_ACCESS_TOKEN",
+          "userid": "90001",
+          "image_index": "90019",
+          "fileTypeStr": "pdf",
+          "ocrMap": "FIXTURE_OCR_MAP",
+          "operate_type": 0,
+          "is_save": 0,
+          "flag": "FIXTURE_INVOICE_FLAG"
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "infos": [
+              {
+                "info": {
+                  "id": "90018",
+                  "type": "样例车票",
+                  "date": "2026-01-05",
+                  "totalAmount": "120.00",
+                  "comm_info": {
+                    "buyer": {
+                      "company": "样例购方"
+                    }
+                  }
+                },
+                "ret": {
+                  "ret": 0
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "create-complete-draft",
+      "request": {
+        "method": "POST",
+        "path": "/api/workflow/core/paService/v1/doCreateRequest",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "json": {
+          "userid": 90001,
+          "workflowId": "1290510326722355255",
+          "isnextflow": 0,
+          "isNewFormData": true,
+          "formData": {
+            "formId": "1253331513746121491",
+            "module": "workflow",
+            "dataDetails": [
+              {
+                "fieldId": "1253331513746121564",
+                "dataOptions": [
+                  {
+                    "optionId": "90001"
+                  }
+                ]
+              },
+              {
+                "fieldId": "1261546892588630022",
+                "dataOptions": [
+                  {
+                    "optionId": "90011",
+                    "content": "样例单位"
+                  }
+                ]
+              },
+              {
+                "fieldId": "1253331513746121565",
+                "dataOptions": [
+                  {
+                    "optionId": "90012",
+                    "content": "样例部门"
+                  }
+                ]
+              },
+              {
+                "fieldId": "1253331513746121566",
+                "content": "2026-01-06"
+              },
+              {
+                "fieldId": "1253331513746121567",
+                "content": "往返居住地报销"
+              },
+              {
+                "fieldId": "1253331513746121570",
+                "content": "120.00"
+              },
+              {
+                "fieldId": "1253331513746121569",
+                "dataOptions": [
+                  {
+                    "optionId": "90013"
+                  }
+                ]
+              },
+              {
+                "fieldId": "1253331513746121586",
+                "dataIndex": 1,
+                "dataOptions": [
+                  {
+                    "optionId": "90002"
+                  }
+                ]
+              },
+              {
+                "fieldId": "1253331513746121571",
+                "dataIndex": 1,
+                "content": "2026-01-05 09"
+              },
+              {
+                "fieldId": "1253331513746121572",
+                "dataIndex": 1,
+                "dataOptions": [
+                  {
+                    "optionId": "90014,90015,90016",
+                    "content": "示例国/示例省/示例市甲"
+                  }
+                ]
+              },
+              {
+                "fieldId": "1253331513746121574",
+                "dataIndex": 1,
+                "content": "2026-01-05 12"
+              },
+              {
+                "fieldId": "1290510429809958913",
+                "dataIndex": 1,
+                "dataOptions": [
+                  {
+                    "optionId": "90014,90015,90017",
+                    "content": "示例国/示例省/示例市乙"
+                  }
+                ]
+              },
+              {
+                "fieldId": "1253331513746121575",
+                "dataIndex": 1,
+                "content": "火车"
+              },
+              {
+                "fieldId": "1253331513746121578",
+                "dataIndex": 1,
+                "content": "1"
+              },
+              {
+                "fieldId": "1253331513746121579",
+                "dataIndex": 1,
+                "content": "120.00"
+              },
+              {
+                "fieldId": "1253331513746121584",
+                "dataIndex": 1,
+                "content": "120.00"
+              },
+              {
+                "fieldId": "1261538251147984899",
+                "dataIndex": 1,
+                "dataOptions": [
+                  {
+                    "optionId": "90018"
+                  }
+                ]
+              },
+              {
+                "fieldId": "1298216086608240642",
+                "dataIndex": 1,
+                "content": "样例购方"
+              },
+              {
+                "fieldId": "1261538251147984900",
+                "dataIndex": 1,
+                "content": "2026-01-05"
+              },
+              {
+                "fieldId": "1261538251147984901",
+                "dataIndex": 1,
+                "content": "120.00"
+              },
+              {
+                "fieldId": "1271869477153382401",
+                "dataIndex": 1,
+                "content": "120.00"
+              },
+              {
+                "fieldId": "1261538324246315034",
+                "dataIndex": 1,
+                "content": "样例车票"
+              },
+              {
+                "fieldId": "1266387299376275466",
+                "dataIndex": 1,
+                "content": "样例收款人"
+              },
+              {
+                "fieldId": "1266387299376275467",
+                "dataIndex": 1,
+                "content": "样例银行"
+              },
+              {
+                "fieldId": "1266387299376275468",
+                "dataIndex": 1,
+                "content": "FIXTURE_BANK_ACCOUNT"
+              },
+              {
+                "fieldId": "1266387299376275469",
+                "dataIndex": 1,
+                "content": "120.00"
+              }
+            ]
+          }
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success",
+            "requestId": "9007199254740993"
+          }
+        }
+      }
+    },
+    {
+      "name": "revise-existing-draft",
+      "request": {
+        "method": "POST",
+        "path": "/api/workflow/core/paService/v1/saveRequest",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "jsonText": "{\"userid\":90001,\"requestId\":9007199254740993,\"isNewFormData\":true,\"formData\":{\"formId\":\"1253331513746121491\",\"module\":\"workflow\",\"dataDetails\":[{\"fieldId\":\"1253331513746121564\",\"dataOptions\":[{\"optionId\":\"90001\"}]},{\"fieldId\":\"1261546892588630022\",\"dataOptions\":[{\"optionId\":\"90011\",\"content\":\"样例单位\"}]},{\"fieldId\":\"1253331513746121565\",\"dataOptions\":[{\"optionId\":\"90012\",\"content\":\"样例部门\"}]},{\"fieldId\":\"1253331513746121566\",\"content\":\"2026-01-06\"},{\"fieldId\":\"1253331513746121567\",\"content\":\"往返居住地报销\"},{\"fieldId\":\"1253331513746121570\",\"content\":\"120.00\"},{\"fieldId\":\"1253331513746121569\",\"dataOptions\":[{\"optionId\":\"90013\"}]},{\"fieldId\":\"1253331513746121586\",\"dataIndex\":1,\"dataOptions\":[{\"optionId\":\"90002\"}]},{\"fieldId\":\"1253331513746121571\",\"dataIndex\":1,\"content\":\"2026-01-05 09\"},{\"fieldId\":\"1253331513746121572\",\"dataIndex\":1,\"dataOptions\":[{\"optionId\":\"90014,90015,90016\",\"content\":\"示例国/示例省/示例市甲\"}]},{\"fieldId\":\"1253331513746121574\",\"dataIndex\":1,\"content\":\"2026-01-05 12\"},{\"fieldId\":\"1290510429809958913\",\"dataIndex\":1,\"dataOptions\":[{\"optionId\":\"90014,90015,90017\",\"content\":\"示例国/示例省/示例市乙\"}]},{\"fieldId\":\"1253331513746121575\",\"dataIndex\":1,\"content\":\"火车\"},{\"fieldId\":\"1253331513746121578\",\"dataIndex\":1,\"content\":\"1\"},{\"fieldId\":\"1253331513746121579\",\"dataIndex\":1,\"content\":\"120.00\"},{\"fieldId\":\"1253331513746121584\",\"dataIndex\":1,\"content\":\"120.00\"},{\"fieldId\":\"1261538251147984899\",\"dataIndex\":1,\"dataOptions\":[{\"optionId\":\"90018\"}]},{\"fieldId\":\"1298216086608240642\",\"dataIndex\":1,\"content\":\"样例购方\"},{\"fieldId\":\"1261538251147984900\",\"dataIndex\":1,\"content\":\"2026-01-05\"},{\"fieldId\":\"1261538251147984901\",\"dataIndex\":1,\"content\":\"120.00\"},{\"fieldId\":\"1271869477153382401\",\"dataIndex\":1,\"content\":\"120.00\"},{\"fieldId\":\"1261538324246315034\",\"dataIndex\":1,\"content\":\"样例车票\"},{\"fieldId\":\"1266387299376275466\",\"dataIndex\":1,\"content\":\"样例收款人\"},{\"fieldId\":\"1266387299376275467\",\"dataIndex\":1,\"content\":\"样例银行\"},{\"fieldId\":\"1266387299376275468\",\"dataIndex\":1,\"content\":\"FIXTURE_BANK_ACCOUNT\"},{\"fieldId\":\"1266387299376275469\",\"dataIndex\":1,\"content\":\"120.00\"}]}}"
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success",
+            "requestId": "9007199254740993"
+          }
+        }
+      },
+      "precisionContract": "requestId is a decimal JSON number token here; do not round via JavaScript Number"
+    },
+    {
+      "name": "read-back-draft",
+      "request": {
+        "method": "GET",
+        "path": "/api/fna/workflow/core/paService/v1/getWorkflowRequest",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN",
+          "userid": "90001",
+          "requestId": "9007199254740993"
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "workflowBaseInfo": {
+              "requestId": "9007199254740993",
+              "workflowId": "1290510326722355255",
+              "flowStatus": {
+                "code": "6",
+                "desc": "待提交"
+              }
+            },
+            "formData": {
+              "formId": "1253331513746121491",
+              "module": "workflow",
+              "dataDetails": [
+                {
+                  "fieldId": "1253331513746121564",
+                  "dataOptions": [
+                    {
+                      "optionId": "90001"
+                    }
+                  ]
+                },
+                {
+                  "fieldId": "1261546892588630022",
+                  "dataOptions": [
+                    {
+                      "optionId": "90011",
+                      "content": "样例单位"
+                    }
+                  ]
+                },
+                {
+                  "fieldId": "1253331513746121565",
+                  "dataOptions": [
+                    {
+                      "optionId": "90012",
+                      "content": "样例部门"
+                    }
+                  ]
+                },
+                {
+                  "fieldId": "1253331513746121566",
+                  "content": "2026-01-06"
+                },
+                {
+                  "fieldId": "1253331513746121567",
+                  "content": "往返居住地报销"
+                },
+                {
+                  "fieldId": "1253331513746121570",
+                  "content": "120.00"
+                },
+                {
+                  "fieldId": "1253331513746121569",
+                  "dataOptions": [
+                    {
+                      "optionId": "90013"
+                    }
+                  ]
+                },
+                {
+                  "fieldId": "1253331513746121586",
+                  "dataIndex": 1,
+                  "dataOptions": [
+                    {
+                      "optionId": "90002"
+                    }
+                  ],
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121571",
+                  "dataIndex": 1,
+                  "content": "2026-01-05 09",
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121572",
+                  "dataIndex": 1,
+                  "dataOptions": [
+                    {
+                      "optionId": "90014,90015,90016",
+                      "content": "示例国/示例省/示例市甲"
+                    }
+                  ],
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121574",
+                  "dataIndex": 1,
+                  "content": "2026-01-05 12",
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1290510429809958913",
+                  "dataIndex": 1,
+                  "dataOptions": [
+                    {
+                      "optionId": "90014,90015,90017",
+                      "content": "示例国/示例省/示例市乙"
+                    }
+                  ],
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121575",
+                  "dataIndex": 1,
+                  "content": "火车",
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121578",
+                  "dataIndex": 1,
+                  "content": "1",
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121579",
+                  "dataIndex": 1,
+                  "content": "120.00",
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121584",
+                  "dataIndex": 1,
+                  "content": "120.00",
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1261538251147984899",
+                  "dataIndex": 1,
+                  "dataOptions": [
+                    {
+                      "optionId": "90018"
+                    }
+                  ],
+                  "subFormId": "1261538251147984898",
+                  "rowId": "90032"
+                },
+                {
+                  "fieldId": "1298216086608240642",
+                  "dataIndex": 1,
+                  "content": "样例购方",
+                  "subFormId": "1261538251147984898",
+                  "rowId": "90032"
+                },
+                {
+                  "fieldId": "1261538251147984900",
+                  "dataIndex": 1,
+                  "content": "2026-01-05",
+                  "subFormId": "1261538251147984898",
+                  "rowId": "90032"
+                },
+                {
+                  "fieldId": "1261538251147984901",
+                  "dataIndex": 1,
+                  "content": "120.00",
+                  "subFormId": "1261538251147984898",
+                  "rowId": "90032"
+                },
+                {
+                  "fieldId": "1271869477153382401",
+                  "dataIndex": 1,
+                  "content": "120.00",
+                  "subFormId": "1261538251147984898",
+                  "rowId": "90032"
+                },
+                {
+                  "fieldId": "1261538324246315034",
+                  "dataIndex": 1,
+                  "content": "样例车票",
+                  "subFormId": "1261538251147984898",
+                  "rowId": "90032"
+                },
+                {
+                  "fieldId": "1266387299376275466",
+                  "dataIndex": 1,
+                  "content": "样例收款人",
+                  "subFormId": "1266387299376275465",
+                  "rowId": "90033"
+                },
+                {
+                  "fieldId": "1266387299376275467",
+                  "dataIndex": 1,
+                  "content": "样例银行",
+                  "subFormId": "1266387299376275465",
+                  "rowId": "90033"
+                },
+                {
+                  "fieldId": "1266387299376275468",
+                  "dataIndex": 1,
+                  "content": "FIXTURE_BANK_ACCOUNT",
+                  "subFormId": "1266387299376275465",
+                  "rowId": "90033"
+                },
+                {
+                  "fieldId": "1266387299376275469",
+                  "dataIndex": 1,
+                  "content": "120.00",
+                  "subFormId": "1266387299376275465",
+                  "rowId": "90033"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "submit-verified-draft",
+      "request": {
+        "method": "POST",
+        "path": "/api/workflow/core/paService/v1/submitRequest",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "jsonText": "{\"userid\":90001,\"requestId\":9007199254740993}"
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success",
+            "requestId": "9007199254740993"
+          }
+        }
+      },
+      "precisionContract": "requestId is a decimal JSON number token here; do not round via JavaScript Number"
+    },
+    {
+      "name": "read-back-after-submit",
+      "request": {
+        "method": "GET",
+        "path": "/api/fna/workflow/core/paService/v1/getWorkflowRequest",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN",
+          "userid": "90001",
+          "requestId": "9007199254740993"
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "success"
+          },
+          "data": {
+            "workflowBaseInfo": {
+              "requestId": "9007199254740993",
+              "workflowId": "1290510326722355255",
+              "flowStatus": {
+                "code": "1",
+                "desc": "审批中"
+              }
+            },
+            "formData": {
+              "formId": "1253331513746121491",
+              "module": "workflow",
+              "dataDetails": [
+                {
+                  "fieldId": "1253331513746121564",
+                  "dataOptions": [
+                    {
+                      "optionId": "90001"
+                    }
+                  ]
+                },
+                {
+                  "fieldId": "1261546892588630022",
+                  "dataOptions": [
+                    {
+                      "optionId": "90011",
+                      "content": "样例单位"
+                    }
+                  ]
+                },
+                {
+                  "fieldId": "1253331513746121565",
+                  "dataOptions": [
+                    {
+                      "optionId": "90012",
+                      "content": "样例部门"
+                    }
+                  ]
+                },
+                {
+                  "fieldId": "1253331513746121566",
+                  "content": "2026-01-06"
+                },
+                {
+                  "fieldId": "1253331513746121567",
+                  "content": "往返居住地报销"
+                },
+                {
+                  "fieldId": "1253331513746121570",
+                  "content": "120.00"
+                },
+                {
+                  "fieldId": "1253331513746121569",
+                  "dataOptions": [
+                    {
+                      "optionId": "90013"
+                    }
+                  ]
+                },
+                {
+                  "fieldId": "1253331513746121586",
+                  "dataIndex": 1,
+                  "dataOptions": [
+                    {
+                      "optionId": "90002"
+                    }
+                  ],
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121571",
+                  "dataIndex": 1,
+                  "content": "2026-01-05 09",
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121572",
+                  "dataIndex": 1,
+                  "dataOptions": [
+                    {
+                      "optionId": "90014,90015,90016",
+                      "content": "示例国/示例省/示例市甲"
+                    }
+                  ],
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121574",
+                  "dataIndex": 1,
+                  "content": "2026-01-05 12",
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1290510429809958913",
+                  "dataIndex": 1,
+                  "dataOptions": [
+                    {
+                      "optionId": "90014,90015,90017",
+                      "content": "示例国/示例省/示例市乙"
+                    }
+                  ],
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121575",
+                  "dataIndex": 1,
+                  "content": "火车",
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121578",
+                  "dataIndex": 1,
+                  "content": "1",
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121579",
+                  "dataIndex": 1,
+                  "content": "120.00",
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1253331513746121584",
+                  "dataIndex": 1,
+                  "content": "120.00",
+                  "subFormId": "1253331513746121563",
+                  "rowId": "90031"
+                },
+                {
+                  "fieldId": "1261538251147984899",
+                  "dataIndex": 1,
+                  "dataOptions": [
+                    {
+                      "optionId": "90018"
+                    }
+                  ],
+                  "subFormId": "1261538251147984898",
+                  "rowId": "90032"
+                },
+                {
+                  "fieldId": "1298216086608240642",
+                  "dataIndex": 1,
+                  "content": "样例购方",
+                  "subFormId": "1261538251147984898",
+                  "rowId": "90032"
+                },
+                {
+                  "fieldId": "1261538251147984900",
+                  "dataIndex": 1,
+                  "content": "2026-01-05",
+                  "subFormId": "1261538251147984898",
+                  "rowId": "90032"
+                },
+                {
+                  "fieldId": "1261538251147984901",
+                  "dataIndex": 1,
+                  "content": "120.00",
+                  "subFormId": "1261538251147984898",
+                  "rowId": "90032"
+                },
+                {
+                  "fieldId": "1271869477153382401",
+                  "dataIndex": 1,
+                  "content": "120.00",
+                  "subFormId": "1261538251147984898",
+                  "rowId": "90032"
+                },
+                {
+                  "fieldId": "1261538324246315034",
+                  "dataIndex": 1,
+                  "content": "样例车票",
+                  "subFormId": "1261538251147984898",
+                  "rowId": "90032"
+                },
+                {
+                  "fieldId": "1266387299376275466",
+                  "dataIndex": 1,
+                  "content": "样例收款人",
+                  "subFormId": "1266387299376275465",
+                  "rowId": "90033"
+                },
+                {
+                  "fieldId": "1266387299376275467",
+                  "dataIndex": 1,
+                  "content": "样例银行",
+                  "subFormId": "1266387299376275465",
+                  "rowId": "90033"
+                },
+                {
+                  "fieldId": "1266387299376275468",
+                  "dataIndex": 1,
+                  "content": "FIXTURE_BANK_ACCOUNT",
+                  "subFormId": "1266387299376275465",
+                  "rowId": "90033"
+                },
+                {
+                  "fieldId": "1266387299376275469",
+                  "dataIndex": 1,
+                  "content": "120.00",
+                  "subFormId": "1266387299376275465",
+                  "rowId": "90033"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

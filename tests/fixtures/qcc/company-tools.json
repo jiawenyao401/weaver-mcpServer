@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "observedDate": "2026-11-08",
+  "source": {
+    "type": "supplier-mcp-tools-list",
+    "endpoint": "https://agent.qcc.com/mcp/company/stream",
+    "sdk": "@modelcontextprotocol/client",
+    "sdkVersion": "2.4.0",
+    "metadataOnly": true,
+    "catalogComplete": true,
+    "remoteToolCount": 16,
+    "catalogSha256": "6a92a29f7836068b442f929c6303ef246b7aa03b324dd15c699c2dc853a7584e",
+    "businessCalls": 0,
+    "schemaApproved": false
+  },
+  "tools": [
+    {
+      "name": "get_company_by_query",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "searchKey": {
+            "type": "string",
+            "description": "企业名称、企业简称、品牌名称、股票简称等多维度检索关键字"
+          }
+        },
+        "required": [
+          "searchKey"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "schemaSha256": "d11604f32f5fd345fb1e3df26a2412eff69c3b6d071a32cadfc0966c461c6047",
+      "description": "根据用户输入的搜索关键词，对企业当前名称、企业简称、品牌名称、股票简称等维度进行模糊搜索，返回唯一精确匹配（自动锁定）或最多 5 个候选主体清单（人工选定）。适用场景：KYB / AML / IC Memo 等所有风控/尽调 SKILL 的实体锚定前置环节、用户输入企业简称、股票简称等模糊关键字时的多候选引导、业务工具返回无匹配项时的反向衔接（先调本工具锁定实体，再重试业务工具）、降低实体歧义导致的错误尽调风险。\r\n【结果处理】\r\n- 唯一精确匹配：直接用统一社会信用代码调下游工具\r\n- 多候选：必须将候选列表完整展示给用户，等待用户明确选定后再调用下游工具。自动选择排名第一的候选项是错误行为，会导致对错误主体发起尽调，产生严重风险。\r\n- 未匹配：提示用户检查关键词拼写后重试\r\n\r\n【不适用场景】\r\n- 已有完整企业名称 + 统一社会信用代码，需校验二要素是否匹配，请使用 verify_company_accuracy\r\n- 已锁定企业、需了解业务简介与行业归类，请使用 get_company_profile",
+      "title": "企业实体识别"
+    },
+    {
+      "name": "get_company_registration_info",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "searchKey": {
+            "type": "string",
+            "description": "企业名称或统一社会信用代码"
+          }
+        },
+        "required": [
+          "searchKey"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "schemaSha256": "40925cbf3ccf3e52e4c3e67a41e76038c8574ab20730163ede23891f28183d36",
+      "description": "查询企业的核心登记信息，当用户需要验证企业身份、了解基本概况（如法定代表人、注册资本、成立时间等）时调用。可提供企业名称、统一社会信用代码、法定代表人、注册资本、成立日期、登记状态、注册地址等关键工商登记信息，支持通过企业名称或统一社会信用代码精确查询。适用于深入了解企业工商背景的场景。数据更新频率：T+0（国家企业信用信息公示系统）。",
+      "title": "企业工商信息"
+    }
+  ]
+}

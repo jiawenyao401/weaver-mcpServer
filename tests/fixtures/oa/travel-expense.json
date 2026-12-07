@@ -1,0 +1,1052 @@
+{
+  "fixtureVersion": 1,
+  "kind": "source-derived",
+  "liveCapture": false,
+  "sourceCommit": "e5ece871ea88789e4dc5779931810244beb117bb",
+  "sourceScope": "current committed xasp; no archive/branches or deployed capture",
+  "sources": [
+    {
+      "path": "skill/oa/oa-travel-expense/references/travel-expense-schema.md",
+      "sha256": "d46b5952abf83984c791624b30166132219f907f9bee6b759e2f017cdbcc7190"
+    },
+    {
+      "path": "skill/oa/oa-travel-expense/references/travel-specific-encoding.md",
+      "sha256": "a42416458885a9e6241f2bafb4ce113d107b2c86deb06f8067170fab0b8e78a8"
+    },
+    {
+      "path": "skill/oa/oa-travel-expense/references/travel-detail-generation.md",
+      "sha256": "c302352c7d40d85740f7fcd2852a79cc39067f0529be605f1d7c7003a873d9b1"
+    },
+    {
+      "path": "skill/oa/oa-travel-expense/references/travel-specific-verification.md",
+      "sha256": "4e5b752e14b616e397b9c96223e52bd1d1d979715a12e90ccab427f01f964c63"
+    },
+    {
+      "path": "skill/oa/oa-travel-expense/references/policy.md",
+      "sha256": "fbf424f35f26c390ed48897788687343d8f7e881eb0fae137a9e3b3cd091dd27"
+    },
+    {
+      "path": "skill/oa/oa-travel-expense/references/location-options.md",
+      "sha256": "23d29378a3294389ef45c9adc306c05acfd0732bf4556a599270137a5dc91dd0"
+    },
+    {
+      "path": "skill/oa/oa-travel-expense/SKILL.md",
+      "sha256": "527f15dd68af7fd24581c7c06e4bbe84dc5568c2f1b2493d0353a51676a912e8"
+    },
+    {
+      "path": "skill/common/oa-expense-common/references/form-data-contract.md",
+      "sha256": "173406bddf30e07184f0f36b25aeb7a7973c849bd67864ae74b046f77adfe0a5"
+    },
+    {
+      "path": "skill/common/oa-expense-common/references/expense-party-payment.md",
+      "sha256": "e1aab49fde1c34db6bb89f6da6f26d352e776cc5f103710ebfd94621e0ce9844"
+    },
+    {
+      "path": "skill/common/oa-expense-common/references/reimbursee-resolution.md",
+      "sha256": "6bd5a47e60d1d62a1cff0e386ed335e07c872f182e0efde39844ee8d00f42a16"
+    },
+    {
+      "path": "skill/common/oa-expense-common/references/expense-evidence.md",
+      "sha256": "0cc437c9273831baa27546257e7e8d65191af6c6f8523cb1c765891372054272"
+    },
+    {
+      "path": "skill/common/oa-shared/references/identity.md",
+      "sha256": "a1c9127c654d203f02c849f4bef8f97e3eaa52ee514eb69f04d94216dea1fe5b"
+    },
+    {
+      "path": "skill/common/oa-shared/references/city-option-resolution.md",
+      "sha256": "664fa7ac0dea4820a23af33122ed6bba68858cd3b9163539c545f33b96a6c5bf"
+    },
+    {
+      "path": "skill/common/oa-shared/references/city-options.json",
+      "sha256": "71c6ecf1773f32cab7303de8acb4718b3458e8f9eba7dbbab4d07c7c03b2e73d"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/travel_expense.py",
+      "sha256": "c884adbafecb5228990dc110246601916ecb4e0f84c75004223655b808fd0062"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/travel_complete.py",
+      "sha256": "22d2baec3c4592ec87aab7ca82d4c60510b6d8f76ac2728e4ee111199f5e59cf"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/draft_status.py",
+      "sha256": "6c49244f16eaf277b0ef445a209a532838dbdce4dbc6ec82bc23fb517372476c"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/travel_apply.py",
+      "sha256": "a7cf0ec4b317d653a02580f49d9bb9360b563b3520a942b1d3f929d34d555fba"
+    },
+    {
+      "path": "apps/cli/src/oa_cli/cities.py",
+      "sha256": "6f0a9aacd3c59b0bfa28cc02907708b8efa0e463e5e110dfcad8ed5b20fc6262"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/invoice/service.py",
+      "sha256": "13c618bd9e6c3f7ba7d899426e3557cfc5bf1fa8a5e8b01e7141a5ab457e0226"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/invoice/models.py",
+      "sha256": "b2040253b75d3c09d83f3c01d8e4306bb75e340cfdeab041a8008ddd016defd2"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/invoice/_constants.py",
+      "sha256": "99f06e11fdd330b96dc636bd928ffc4c258b764156ffbd63a322571a9d3a0e24"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/workflow/service.py",
+      "sha256": "b2f44db2ed8fabbdabf2fb6c12f111ad57e7980d99817ff14706e205919bb105"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/workflow/models.py",
+      "sha256": "96b2c0b6e379a9087f674442a505f8e2b9bbc6a4becebf36df2fca5c37cf05da"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/workflow/_constants.py",
+      "sha256": "5e5f87c7869b680fd18ed39572cf81c75f4ba246aeff3904cde47bf1dface4a5"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/form/service.py",
+      "sha256": "57e00f172ed88a79e977fd75fa2ec406fdb7faa2a33b88e40f4bf4156a84c368"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/api/form/_constants.py",
+      "sha256": "c9740d2a6db97017b4551a547894aed730aa2ffb23b1536a2b7fb8ab70a0ba43"
+    },
+    {
+      "path": "packages/sdk/src/oa_sdk/oa-environments.json",
+      "sha256": "c194c209a029c28772e828ab91013e909c8f8a4fd2475ef837bb61384384cbed"
+    },
+    {
+      "path": "skill/common/oa-workflow/references/submit-action.md",
+      "sha256": "db92c9349cfb25decf023051592bfe354c787be288e99d7c5776aca65aab49b0"
+    },
+    {
+      "path": "server_plugin/runtime/oa_native_draft.py",
+      "sha256": "88f465ed7b02deb05f897ee9eccc604e15606a3411502e2c1172bce60d474668"
+    }
+  ],
+  "template": {
+    "candidateOnly": true,
+    "verifiedForWrite": false,
+    "name": "差旅费报销",
+    "workflowId": "1279393955010846720",
+    "formId": "1253299138274254854",
+    "module": "workflow",
+    "schemaSource": "skill/oa/oa-travel-expense/references/travel-expense-schema.md",
+    "schemaSha256": "d46b5952abf83984c791624b30166132219f907f9bee6b759e2f017cdbcc7190",
+    "fieldGroups": {
+      "main": {
+        "fields": [
+          {
+            "name": "申请人",
+            "fieldId": "1253299610586439685",
+            "dataKey": "sqr",
+            "component": "Employee",
+            "encoding": "dataOptions",
+            "businessStatus": "业务必填",
+            "sourceLine": 41
+          },
+          {
+            "name": "申请部门",
+            "fieldId": "1253299610586439686",
+            "dataKey": "sqbm",
+            "component": "Department",
+            "encoding": "dataOptions",
+            "businessStatus": "业务必填",
+            "sourceLine": 42
+          },
+          {
+            "name": "申请日期",
+            "fieldId": "1253299610586439687",
+            "dataKey": "sqrq",
+            "component": "DateComponent",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 43
+          },
+          {
+            "name": "出差事由",
+            "fieldId": "1253299610586439688",
+            "dataKey": "ccsy",
+            "component": "Text",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 44
+          },
+          {
+            "name": "报销总额",
+            "fieldId": "1253299610586439689",
+            "dataKey": "bxze",
+            "component": "Money",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 45
+          },
+          {
+            "name": "目的地",
+            "fieldId": "1302769739714297858",
+            "dataKey": "mdd",
+            "component": "Text",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 46
+          },
+          {
+            "name": "附件",
+            "fieldId": "1253299885531455490",
+            "dataKey": "fj",
+            "component": "FileComponent",
+            "encoding": "dataOptions",
+            "businessStatus": "条件必填",
+            "sourceLine": 47
+          },
+          {
+            "name": "申请单位",
+            "fieldId": "1261248478487396357",
+            "dataKey": "sqdw",
+            "component": "SubCompany",
+            "encoding": "dataOptions",
+            "businessStatus": "业务必填",
+            "sourceLine": 48
+          },
+          {
+            "name": "项目名称",
+            "fieldId": "1276692845840220160",
+            "dataKey": "xmmc",
+            "component": "Text",
+            "encoding": "content",
+            "businessStatus": "默认省略",
+            "sourceLine": 49
+          },
+          {
+            "name": "相关申请流程",
+            "fieldId": "1274903884402851842",
+            "dataKey": "xglc",
+            "component": "Flow",
+            "encoding": "dataOptions",
+            "businessStatus": "默认省略",
+            "sourceLine": 50
+          },
+          {
+            "name": "预算科目",
+            "fieldId": "1257755944102051841",
+            "dataKey": "yskm",
+            "component": "RelateBrowser",
+            "encoding": "dataOptions",
+            "businessStatus": "默认省略",
+            "sourceLine": 51
+          },
+          {
+            "name": "费用承担主体",
+            "fieldId": "1257756446579671040",
+            "dataKey": "fycdzt",
+            "component": "Text",
+            "encoding": "content",
+            "businessStatus": "默认省略",
+            "sourceLine": 52
+          }
+        ]
+      },
+      "payment": {
+        "fields": [
+          {
+            "name": "收款人",
+            "fieldId": "1266384292806893592",
+            "dataKey": null,
+            "component": "Text",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 59
+          },
+          {
+            "name": "开户银行",
+            "fieldId": "1266384292806893593",
+            "dataKey": null,
+            "component": "Text",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 60
+          },
+          {
+            "name": "银行账号",
+            "fieldId": "1266384292806893594",
+            "dataKey": null,
+            "component": "Text",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 61
+          },
+          {
+            "name": "付款金额",
+            "fieldId": "1266384292806893595",
+            "dataKey": null,
+            "component": "Money",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 62
+          }
+        ],
+        "subFormId": "1266384292806893591"
+      },
+      "travel": {
+        "fields": [
+          {
+            "name": "出差人",
+            "fieldId": "1253299885531455493",
+            "dataKey": "ccr",
+            "component": "Employee",
+            "encoding": "dataOptions",
+            "businessStatus": "业务必填",
+            "sourceLine": 69
+          },
+          {
+            "name": "出发时间",
+            "fieldId": "1253300757384650752",
+            "dataKey": "cfsj",
+            "component": "DateComponent",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 70
+          },
+          {
+            "name": "出发地点",
+            "fieldId": "1253300757384650753",
+            "dataKey": "cfdd",
+            "component": "City",
+            "encoding": "dataOptions",
+            "businessStatus": "业务必填",
+            "sourceLine": 71
+          },
+          {
+            "name": "到达时间",
+            "fieldId": "1253300757384650754",
+            "dataKey": "ddsj",
+            "component": "DateComponent",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 72
+          },
+          {
+            "name": "到达地点",
+            "fieldId": "1253300757384650755",
+            "dataKey": "dddd",
+            "component": "City",
+            "encoding": "dataOptions",
+            "businessStatus": "业务必填",
+            "sourceLine": 73
+          },
+          {
+            "name": "交通工具",
+            "fieldId": "1253300757384650756",
+            "dataKey": "jtgj",
+            "component": "Text",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 74
+          },
+          {
+            "name": "单据张数",
+            "fieldId": "1253300877710843914",
+            "dataKey": "djzs",
+            "component": "NumberComponent",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 75
+          },
+          {
+            "name": "金额",
+            "fieldId": "1253300877710843915",
+            "dataKey": "je",
+            "component": "Money",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 76
+          },
+          {
+            "name": "出差天数",
+            "fieldId": "1253300877710843916",
+            "dataKey": "ccts",
+            "component": "NumberComponent",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 77
+          },
+          {
+            "name": "每天补贴",
+            "fieldId": "1253300877710843917",
+            "dataKey": "mtbt",
+            "component": "Money",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 78
+          },
+          {
+            "name": "补贴金额",
+            "fieldId": "1253300877710843918",
+            "dataKey": "btje",
+            "component": "Money",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 79
+          },
+          {
+            "name": "住宿费",
+            "fieldId": "1253301307157241864",
+            "dataKey": "zsf",
+            "component": "Money",
+            "encoding": "content",
+            "businessStatus": "条件必填",
+            "sourceLine": 80
+          },
+          {
+            "name": "市内交通费",
+            "fieldId": "1253301307157241865",
+            "dataKey": "snjtf",
+            "component": "Money",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 81
+          },
+          {
+            "name": "其他金额",
+            "fieldId": "1253301307157241866",
+            "dataKey": "qtje",
+            "component": "Money",
+            "encoding": "content",
+            "businessStatus": "条件必填",
+            "sourceLine": 82
+          },
+          {
+            "name": "合计",
+            "fieldId": "1253301307157241867",
+            "dataKey": "hj",
+            "component": "Money",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 83
+          },
+          {
+            "name": "特殊说明",
+            "fieldId": "1253301307157241868",
+            "dataKey": "tssm",
+            "component": "Text",
+            "encoding": "content",
+            "businessStatus": "条件必填",
+            "sourceLine": 84
+          },
+          {
+            "name": "出差地点新",
+            "fieldId": "1271135965534199813",
+            "dataKey": "ccddx",
+            "component": "City",
+            "encoding": "dataOptions",
+            "businessStatus": "默认省略",
+            "sourceLine": 85
+          },
+          {
+            "name": "到达地点新",
+            "fieldId": "1271135965534199814",
+            "dataKey": "ddddx",
+            "component": "City",
+            "encoding": "dataOptions",
+            "businessStatus": "默认省略",
+            "sourceLine": 86
+          }
+        ],
+        "subFormId": "1253299885531455491"
+      },
+      "invoice": {
+        "fields": [
+          {
+            "name": "上传发票",
+            "fieldId": "1261248478487396360",
+            "dataKey": null,
+            "component": "EinvoiceComponent",
+            "encoding": "dataOptions",
+            "businessStatus": "业务必填",
+            "sourceLine": 93
+          },
+          {
+            "name": "发票日期",
+            "fieldId": "1261248478487396361",
+            "dataKey": null,
+            "component": "DateComponent",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 94
+          },
+          {
+            "name": "发票金额",
+            "fieldId": "1261249637910462469",
+            "dataKey": null,
+            "component": "Money",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 95
+          },
+          {
+            "name": "购买方",
+            "fieldId": "1297967841852219392",
+            "dataKey": null,
+            "component": "Text",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 96
+          },
+          {
+            "name": "费用说明",
+            "fieldId": "1261490955110727680",
+            "dataKey": null,
+            "component": "Text",
+            "encoding": "content",
+            "businessStatus": "业务必填",
+            "sourceLine": 97
+          },
+          {
+            "name": "相关流程",
+            "fieldId": "1261490955110727681",
+            "dataKey": null,
+            "component": "Workflow",
+            "encoding": "dataOptions",
+            "businessStatus": "默认省略",
+            "sourceLine": 98
+          },
+          {
+            "name": "相关附件",
+            "fieldId": "1261490955110727682",
+            "dataKey": null,
+            "component": "FileComponent",
+            "encoding": "dataOptions",
+            "businessStatus": "默认省略",
+            "sourceLine": 99
+          }
+        ],
+        "subFormId": "1261248478487396359"
+      }
+    }
+  },
+  "encoding": {
+    "domainIds": "strings; never round through JavaScript Number",
+    "workflowUseridWire": "JSON integer token emitted losslessly by trusted operator injection",
+    "formShell": [
+      "formId",
+      "module",
+      "dataDetails"
+    ],
+    "mainDataIndex": null,
+    "subformDataIndex": "positive integer; each subform independently starts at 1",
+    "contentAndDataOptions": "exclusive",
+    "money": "exact decimal string with two fractional digits; business rounding remains to be verified",
+    "travelDateTime": "YYYY-MM-DD HH",
+    "otherDate": "YYYY-MM-DD",
+    "options": {
+      "Employee": "{optionId:string,type:user,content?:string}",
+      "Department": "{optionId:string,type:department,content?:string}",
+      "SubCompany": "{optionId:string,type:subcompany,content?:string}",
+      "City": "same-record {optionId:countryId,provinceId,cityId;content:country/province/city}",
+      "FileComponent": "{optionId:confirmed ordinary fileId}",
+      "EinvoiceComponent": "{optionId:confirmed OCR infoId}; never uploaded fileId"
+    }
+  },
+  "identity": {
+    "operator": "independent explicit OA connection operatorId; full personnel verification required",
+    "applicant": "same person as configured operator; sqr",
+    "reimbursee": "independent explicitly selected/verified traveler; every travel row ccr",
+    "delegated": "different reimbursee does not change workflow/upload/OCR/valid userid or applicant organizations",
+    "payment": "independent evidence; do not copy operator account for another reimbursee"
+  },
+  "cityExamples": {
+    "kind": "source-catalog-candidates",
+    "targetEnvironmentVerified": false,
+    "sourceSha256": "71c6ecf1773f32cab7303de8acb4718b3458e8f9eba7dbbab4d07c7c03b2e73d",
+    "options": [
+      {
+        "provinceName": "广东省",
+        "cityName": "深圳市",
+        "optionId": "691955639858126848,691956413153566728,691956421651226644",
+        "content": "中国/广东省/深圳市"
+      },
+      {
+        "provinceName": "四川省",
+        "cityName": "成都市",
+        "optionId": "691955639858126848,691956554887487506,691956554887487508",
+        "content": "中国/四川省/成都市"
+      }
+    ]
+  },
+  "protocols": [
+    {
+      "id": "ordinary-file-upload",
+      "method": "POST",
+      "path": "/api/file/v2/common/upload",
+      "accessTokenLocation": "query",
+      "headers": [
+        "tenantKey if configured"
+      ],
+      "multipart": {
+        "module": "document",
+        "name": "original safe filename",
+        "userid": "verified operator personnel ID string",
+        "file": "real file bytes"
+      },
+      "responseFields": [
+        "data.fileid",
+        "data.name",
+        "data.extName"
+      ],
+      "effects": [
+        "upload"
+      ],
+      "notes": "ocr=0 selects this separate endpoint in xasp; it is not a multipart field sent to common upload"
+    },
+    {
+      "id": "invoice-file-upload",
+      "method": "POST",
+      "path": "/api/inc/file/v1/uploadFileSpilit",
+      "accessTokenLocation": "multipart",
+      "headers": [
+        "tenantKey required by caller"
+      ],
+      "multipart": {
+        "access_token": "runtime-injected",
+        "userid": "verified operator personnel ID string",
+        "ocr": "1",
+        "file": "real invoice bytes"
+      },
+      "responseFields": [
+        "data.id or confirmed data.ids",
+        "data.fileType",
+        "data.ocrMap"
+      ],
+      "effects": [
+        "upload"
+      ]
+    },
+    {
+      "id": "invoice-ocr-save",
+      "method": "POST",
+      "path": "/api/inc/biz/v1/ocr",
+      "accessTokenLocation": "json",
+      "headers": [
+        "tenantKey"
+      ],
+      "jsonFields": {
+        "access_token": "runtime-injected",
+        "userid": "verified operator; source CLI passes a string",
+        "image_index": "same upload fileId",
+        "fileTypeStr": "same upload fileType",
+        "ocrMap": "same upload exact ocrMap",
+        "operate_type": 0,
+        "is_save": 0,
+        "flag": "PENDING_VERIFIED_INVOICE_SOURCE_CODE"
+      },
+      "responseFields": [
+        "data.infos[].ret",
+        "data.infos[].info.id",
+        "data.infos[].info.comm_info",
+        "data.infos[].info.ext"
+      ],
+      "effects": [
+        "create"
+      ],
+      "notes": "is_save=0 persists recognized invoice; upload ocr=1, OCR flag and valid flag=100 are different fields"
+    },
+    {
+      "id": "invoice-valid",
+      "method": "POST",
+      "path": "/sapi/inc/biz/v1/valid",
+      "accessTokenLocation": "json",
+      "headers": [
+        "tenantKey"
+      ],
+      "jsonFields": {
+        "userid": "verified operator",
+        "access_token": "runtime-injected",
+        "info": {
+          "id": "same OCR infoId"
+        },
+        "scan": "",
+        "flag": 100,
+        "is_cut": 0,
+        "is_save": 0,
+        "operate_type": 0,
+        "req_base": {
+          "trace": "runtime timestamp string",
+          "dev": 1
+        }
+      },
+      "effects": [
+        "remote-verification; target side effects still to confirm"
+      ],
+      "notes": "API ret=0 alone is not authenticity. Only real 1674 is source-classified not_applicable for draft; it does not authorize submission"
+    },
+    {
+      "id": "create-complete-draft",
+      "method": "POST",
+      "path": "/api/workflow/core/paService/v1/doCreateRequest",
+      "accessTokenLocation": "query",
+      "jsonFields": [
+        "userid:lossless integer",
+        "workflowId:string",
+        "isnextflow:0",
+        "isNewFormData:true",
+        "formData:candidate form"
+      ],
+      "responseFields": [
+        "message.requestId"
+      ],
+      "effects": [
+        "create"
+      ],
+      "notes": "full form is in first create. Unknown create result requires reconciliation; do not append/save the same rows blindly"
+    },
+    {
+      "id": "save-blank-draft",
+      "method": "POST",
+      "path": "/api/workflow/core/paService/v1/saveRequest",
+      "accessTokenLocation": "query",
+      "jsonFields": [
+        "userid:lossless integer",
+        "requestId:lossless integer",
+        "isNewFormData:true",
+        "formData:inner form only"
+      ],
+      "effects": [
+        "update"
+      ],
+      "notes": "source workflow guidance restricts to confirmed empty pending draft; not automatic second write after full create"
+    },
+    {
+      "id": "patch-existing-draft",
+      "method": "POST",
+      "path": "/api/workflow/core/paService/v1/saveFormData",
+      "accessTokenLocation": "query",
+      "jsonFields": [
+        "userid:lossless integer",
+        "requestId:lossless integer",
+        "formData:inner patch only"
+      ],
+      "effects": [
+        "update"
+      ],
+      "notes": "candidate protocol only; current first-form scope and target semantics must be verified before exposing"
+    },
+    {
+      "id": "submit-draft",
+      "method": "POST",
+      "path": "/api/workflow/core/paService/v1/submitRequest",
+      "accessTokenLocation": "query",
+      "jsonFields": [
+        "userid:lossless integer",
+        "requestId:lossless integer",
+        "remark?:string"
+      ],
+      "effects": [
+        "submit"
+      ],
+      "notes": "same generic endpoint can approve an existing flow; new CLI must restrict this first-form operation to its verified pending draft"
+    },
+    {
+      "id": "readback",
+      "method": "GET",
+      "path": "/api/fna/workflow/core/paService/v1/getWorkflowRequest",
+      "accessTokenLocation": "query",
+      "queryFields": [
+        "userid:string",
+        "requestId:string"
+      ],
+      "effects": [
+        "read"
+      ],
+      "notes": "compare same request/workflow/operator/form, exact field/option/row/material sets, money and actual status; accepted response is insufficient"
+    }
+  ],
+  "samplesDispatchable": false,
+  "sampleWarning": "All data IDs, people, payment and financial values below are synthetic; wire shape only, no real business completion. Zero subsidy is an explicitly chosen fixture value, not a policy default. Never dispatch these samples to OA.",
+  "cases": [
+    {
+      "id": "delegated-complete-draft-wire-shape",
+      "request": {
+        "method": "POST",
+        "path": "/api/workflow/core/paService/v1/doCreateRequest",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "jsonText": "{\"userid\":9007199254740993101,\"workflowId\":\"1279393955010846720\",\"isnextflow\":0,\"isNewFormData\":true,\"formData\":{\"formId\":\"1253299138274254854\",\"module\":\"workflow\",\"dataDetails\":[{\"fieldId\":\"1253299610586439685\",\"dataOptions\":[{\"optionId\":\"9007199254740993101\",\"content\":\"FIXTURE_OPERATOR\",\"type\":\"user\"}]},{\"fieldId\":\"1253299610586439686\",\"dataOptions\":[{\"optionId\":\"9007199254740993301\",\"type\":\"department\"}]},{\"fieldId\":\"1261248478487396357\",\"dataOptions\":[{\"optionId\":\"9007199254740993302\",\"type\":\"subcompany\"}]},{\"fieldId\":\"1253299610586439687\",\"content\":\"2026-01-02\"},{\"fieldId\":\"1253299610586439688\",\"content\":\"FIXTURE_TRAVEL_REASON\"},{\"fieldId\":\"1302769739714297858\",\"content\":\"FIXTURE_DESTINATION\"},{\"fieldId\":\"1253299610586439689\",\"content\":\"12.34\"},{\"fieldId\":\"1253299885531455493\",\"dataOptions\":[{\"optionId\":\"9007199254740993102\",\"content\":\"FIXTURE_TRAVELER\",\"type\":\"user\"}],\"dataIndex\":1},{\"fieldId\":\"1253300757384650752\",\"content\":\"2026-01-02 08\",\"dataIndex\":1},{\"fieldId\":\"1253300757384650754\",\"content\":\"2026-01-02 10\",\"dataIndex\":1},{\"fieldId\":\"1253300757384650753\",\"dataOptions\":[{\"optionId\":\"691955639858126848,691956413153566728,691956421651226644\",\"content\":\"中国/广东省/深圳市\"}],\"dataIndex\":1},{\"fieldId\":\"1253300757384650755\",\"dataOptions\":[{\"optionId\":\"691955639858126848,691956554887487506,691956554887487508\",\"content\":\"中国/四川省/成都市\"}],\"dataIndex\":1},{\"fieldId\":\"1253300757384650756\",\"content\":\"FIXTURE_TRANSPORT\",\"dataIndex\":1},{\"fieldId\":\"1253300877710843914\",\"content\":\"1\",\"dataIndex\":1},{\"fieldId\":\"1253300877710843915\",\"content\":\"12.34\",\"dataIndex\":1},{\"fieldId\":\"1253300877710843916\",\"content\":\"1\",\"dataIndex\":1},{\"fieldId\":\"1253300877710843917\",\"content\":\"0.00\",\"dataIndex\":1},{\"fieldId\":\"1253300877710843918\",\"content\":\"0.00\",\"dataIndex\":1},{\"fieldId\":\"1253301307157241865\",\"content\":\"0.00\",\"dataIndex\":1},{\"fieldId\":\"1253301307157241867\",\"content\":\"12.34\",\"dataIndex\":1},{\"fieldId\":\"1266384292806893592\",\"content\":\"FIXTURE_PAYEE\",\"dataIndex\":1},{\"fieldId\":\"1266384292806893593\",\"content\":\"FIXTURE_BANK\",\"dataIndex\":1},{\"fieldId\":\"1266384292806893594\",\"content\":\"FIXTURE_ACCOUNT\",\"dataIndex\":1},{\"fieldId\":\"1266384292806893595\",\"content\":\"12.34\",\"dataIndex\":1},{\"fieldId\":\"1261248478487396360\",\"dataOptions\":[{\"optionId\":\"9007199254740993202\"}],\"dataIndex\":1},{\"fieldId\":\"1261248478487396361\",\"content\":\"2026-01-02\",\"dataIndex\":1},{\"fieldId\":\"1261249637910462469\",\"content\":\"12.34\",\"dataIndex\":1},{\"fieldId\":\"1297967841852219392\",\"content\":\"FIXTURE_BUYER_COMPANY\",\"dataIndex\":1},{\"fieldId\":\"1261490955110727680\",\"content\":\"FIXTURE_INVOICE_DESCRIPTION\",\"dataIndex\":1}]}}"
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "",
+            "requestId": "9007199254740993199"
+          }
+        }
+      },
+      "expect": {
+        "operatorId": "9007199254740993101",
+        "reimburseeId": "9007199254740993102",
+        "apiAcceptanceOnly": true,
+        "remoteVerified": false
+      }
+    },
+    {
+      "id": "draft-readback-candidate",
+      "request": {
+        "method": "GET",
+        "path": "/api/fna/workflow/core/paService/v1/getWorkflowRequest",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN",
+          "userid": "9007199254740993101",
+          "requestId": "9007199254740993199"
+        }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": ""
+          },
+          "data": {
+            "workflowBaseInfo": {
+              "requestId": "9007199254740993199",
+              "workflowId": "1279393955010846720",
+              "userId": "9007199254740993101",
+              "flowStatus": {
+                "code": 6,
+                "desc": "待提交"
+              }
+            },
+            "formData": {
+              "formId": "1253299138274254854",
+              "module": "workflow",
+              "dataDetails": [
+                {
+                  "fieldId": "1253299610586439685",
+                  "dataOptions": [
+                    {
+                      "optionId": "9007199254740993101",
+                      "content": "FIXTURE_OPERATOR",
+                      "type": "user"
+                    }
+                  ]
+                },
+                {
+                  "fieldId": "1253299610586439686",
+                  "dataOptions": [
+                    {
+                      "optionId": "9007199254740993301",
+                      "type": "department"
+                    }
+                  ]
+                },
+                {
+                  "fieldId": "1261248478487396357",
+                  "dataOptions": [
+                    {
+                      "optionId": "9007199254740993302",
+                      "type": "subcompany"
+                    }
+                  ]
+                },
+                {
+                  "fieldId": "1253299610586439687",
+                  "content": "2026-01-02"
+                },
+                {
+                  "fieldId": "1253299610586439688",
+                  "content": "FIXTURE_TRAVEL_REASON"
+                },
+                {
+                  "fieldId": "1302769739714297858",
+                  "content": "FIXTURE_DESTINATION"
+                },
+                {
+                  "fieldId": "1253299610586439689",
+                  "content": "12.34"
+                },
+                {
+                  "fieldId": "1253299885531455493",
+                  "dataOptions": [
+                    {
+                      "optionId": "9007199254740993102",
+                      "content": "FIXTURE_TRAVELER",
+                      "type": "user"
+                    }
+                  ],
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1253300757384650752",
+                  "content": "2026-01-02 08",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1253300757384650754",
+                  "content": "2026-01-02 10",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1253300757384650753",
+                  "dataOptions": [
+                    {
+                      "optionId": "691955639858126848,691956413153566728,691956421651226644",
+                      "content": "中国/广东省/深圳市"
+                    }
+                  ],
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1253300757384650755",
+                  "dataOptions": [
+                    {
+                      "optionId": "691955639858126848,691956554887487506,691956554887487508",
+                      "content": "中国/四川省/成都市"
+                    }
+                  ],
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1253300757384650756",
+                  "content": "FIXTURE_TRANSPORT",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1253300877710843914",
+                  "content": "1",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1253300877710843915",
+                  "content": "12.34",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1253300877710843916",
+                  "content": "1",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1253300877710843917",
+                  "content": "0.00",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1253300877710843918",
+                  "content": "0.00",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1253301307157241865",
+                  "content": "0.00",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1253301307157241867",
+                  "content": "12.34",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1266384292806893592",
+                  "content": "FIXTURE_PAYEE",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1266384292806893593",
+                  "content": "FIXTURE_BANK",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1266384292806893594",
+                  "content": "FIXTURE_ACCOUNT",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1266384292806893595",
+                  "content": "12.34",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1261248478487396360",
+                  "dataOptions": [
+                    {
+                      "optionId": "9007199254740993202"
+                    }
+                  ],
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1261248478487396361",
+                  "content": "2026-01-02",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1261249637910462469",
+                  "content": "12.34",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1297967841852219392",
+                  "content": "FIXTURE_BUYER_COMPANY",
+                  "dataIndex": 1
+                },
+                {
+                  "fieldId": "1261490955110727680",
+                  "content": "FIXTURE_INVOICE_DESCRIPTION",
+                  "dataIndex": 1
+                }
+              ]
+            },
+            "workflowRequestLogs": []
+          }
+        }
+      },
+      "expect": {
+        "statusIsSourceCandidateOnly": true,
+        "targetStatusMustBeVerified": true,
+        "remoteVerified": false
+      }
+    },
+    {
+      "id": "submit-wire-shape-not-result-proof",
+      "request": {
+        "method": "POST",
+        "path": "/api/workflow/core/paService/v1/submitRequest",
+        "query": {
+          "access_token": "FIXTURE_ACCESS_TOKEN"
+        },
+        "jsonText": "{\"userid\":9007199254740993101,\"requestId\":9007199254740993199,\"remark\":\"FIXTURE_SUBMIT_REMARK\"}"
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": {
+            "errcode": "0",
+            "errmsg": "",
+            "requestId": "9007199254740993199"
+          }
+        }
+      },
+      "expect": {
+        "apiAcceptanceOnly": true,
+        "sameObjectReadbackRequired": true,
+        "remoteVerified": false
+      }
+    }
+  ],
+  "pendingLiveVerification": [
+    "authorized production OA operator and independently resolved reimbursee",
+    "actual invoice originals and actual completed travel facts; application document is supporting material only",
+    "workflow/form identity and full current schema including field IDs, component keys, subforms, required/deleted flags, options, precision and limits",
+    "production binding to exact source schema fingerprint; travel_expense is absent from committed environment registry",
+    "current production city cascade IDs and organization options",
+    "invoice source flag mapping for this environment and input channel; no default from another template/test",
+    "current subsidy policy, actual expense eligibility, arrival-time evidence and no guessed actual itinerary",
+    "create/save/patch/submit accepted responses, status transitions and authoritative same-object readback",
+    "remote idempotency/reconciliation support for upload, saved OCR, creation and submission; not proven by source",
+    "authenticity/not_applicable and duplicate/in-use invoice semantics before formal submission"
+  ]
+}

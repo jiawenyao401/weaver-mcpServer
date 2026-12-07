@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "skills": [
+    {
+      "id": "shared",
+      "directory": "huaqing-shared",
+      "dependencies": [],
+      "references": [
+        "oa-task-routes.md",
+        "oa-identity-and-permissions.md",
+        "execution-recovery.md"
+      ]
+    },
+    {
+      "id": "oa-auth",
+      "directory": "oa-auth",
+      "dependencies": [
+        "shared"
+      ],
+      "operations": [
+        "oa.auth.status",
+        "oa.auth.login",
+        "oa.auth.refresh",
+        "oa.auth.logout"
+      ],
+      "references": [
+        "session.md",
+        "connection-setup.md"
+      ]
+    },
+    {
+      "id": "oa-person",
+      "directory": "oa-person",
+      "dependencies": [
+        "shared"
+      ],
+      "operations": [
+        "oa.identity.show",
+        "oa.identity.verify",
+        "oa.person.resolve"
+      ],
+      "references": [
+        "read-person-query.md",
+        "operator-identity.md"
+      ]
+    },
+    {
+      "id": "oa-file",
+      "directory": "oa-file",
+      "dependencies": [
+        "shared"
+      ],
+      "operations": [
+        "oa.file.inspect",
+        "oa.file.info",
+        "oa.file.preview",
+        "oa.file.download",
+        "oa.file.upload"
+      ]
+    },
+    {
+      "id": "oa-invoice",
+      "directory": "oa-invoice",
+      "dependencies": [
+        "shared"
+      ],
+      "operations": [
+        "oa.invoice.upload",
+        "oa.invoice.recognize",
+        "oa.invoice.query",
+        "oa.invoice.inspect"
+      ],
+      "references": [
+        "upload-original.md",
+        "read-invoices.md"
+      ]
+    },
+    {
+      "id": "oa-workflow",
+      "directory": "oa-workflow",
+      "dependencies": [
+        "shared",
+        "oa-auth",
+        "oa-person",
+        "oa-file"
+      ],
+      "operations": [
+        "oa.workflow.todo",
+        "oa.workflow.todo.count",
+        "oa.workflow.detail",
+        "oa.workflow.request.get",
+        "oa.workflow.request.list.mine",
+        "oa.workflow.request.actions",
+        "oa.workflow.request.decision.options",
+        "oa.workflow.request.approve",
+        "oa.workflow.request.reject",
+        "oa.workflow.request.logs",
+        "oa.workflow.request.list.all",
+        "oa.workflow.request.list.handled",
+        "oa.workflow.draft.list",
+        "oa.workflow.draft.inspect",
+        "oa.workflow.approval.data.list",
+        "oa.workflow.approval.data.get",
+        "oa.workflow.approval.data.batch.get",
+        "oa.workflow.form.context",
+        "oa.workflow.form.info",
+        "oa.workflow.form.options",
+        "oa.workflow.form.candidates",
+        "oa.workflow.search",
+        "oa.workflow.form.resolve",
+        "oa.workflow.fields",
+        "oa.workflow.draft.create",
+        "oa.workflow.draft.submit",
+        "oa.workflow.draft.routes",
+        "oa.workflow.form.fill",
+        "oa.workflow.travel.application.draft"
+      ],
+      "references": [
+        "drafts.md",
+        "execution.md",
+        "read-workflow.md",
+        "travel-application.md"
+      ]
+    },
+    {
+      "id": "oa-workflow-travel-expense-reimbursement",
+      "directory": "oa-workflow-travel-expense-reimbursement",
+      "dependencies": [
+        "oa-workflow",
+        "oa-invoice",
+        "oa-file"
+      ],
+      "references": [
+        "travel.md",
+        "material-evidence.md",
+        "travel-complete.md",
+        "travel-payment.md"
+      ],
+      "operations": [
+        "oa.invoice.match",
+        "oa.invoice.materials.check",
+        "oa.city.search",
+        "oa.expense.materials.check",
+        "oa.expense.draft",
+        "oa.expense.invoice.preflight",
+        "oa.expense.invoice.save",
+        "oa.expense.invoice.link",
+        "oa.expense.amend",
+        "oa.expense.payment.fill",
+        "oa.expense.itinerary.fill",
+        "oa.expense.inspect",
+        "oa.expense.complete",
+        "oa.expense.invoice.verify",
+        "oa.workflow.submit"
+      ]
+    },
+    {
+      "id": "oa-workflow-commuting-expense-reimbursement",
+      "directory": "oa-workflow-commuting-expense-reimbursement",
+      "dependencies": [
+        "oa-workflow",
+        "oa-workflow-travel-expense-reimbursement"
+      ],
+      "operations": [
+        "oa.expense.home.draft",
+        "oa.expense.home.fill"
+      ],
+      "references": [
+        "home-travel.md"
+      ]
+    }
+  ]
+}

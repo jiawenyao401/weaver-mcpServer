@@ -1,0 +1,54 @@
+{
+  "name": "@huaqing/oa-mcp-server",
+  "version": "0.1.0-dev.71",
+  "description": "Standalone OA MCP server and execution runtime",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.19.0 <25"
+  },
+  "files": [
+    "npm-shrinkwrap.json",
+    "dist/service",
+    "dist/runtime",
+    "dist/providers/oa",
+    "dist/catalog",
+    "dist/compat/oa-expense",
+    "dist/mcp-server/operations.js",
+    "dist/mcp-server/operations.js.map",
+    "dist/skills",
+    "skills",
+    "README.md",
+    "docs/contracts",
+    "docs/state-maintenance.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "node --import tsx scripts/check-boundaries.ts",
+    "pretest": "npm run build",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "catalog:generate": "node --import tsx scripts/catalog.ts",
+    "catalog:check": "node --import tsx scripts/catalog.ts --check",
+    "smoke:package": "node scripts/oa-service-package-smoke.mjs",
+    "check": "npm run typecheck && npm run lint && npm run catalog:check && npm run skills:check && npm run test",
+    "prepack": "node -e \"require('node:fs').copyFileSync('package-lock.json','npm-shrinkwrap.json')\" && npm run build && npm run catalog:check && npm run skills:check",
+    "postpack": "node -e \"require('node:fs').unlinkSync('npm-shrinkwrap.json')\"",
+    "skills:check": "node --import tsx scripts/skills-check.ts",
+    "start": "node dist/service/main.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/server": "2.4.0",
+    "@napi-rs/keyring": "2.1.2",
+    "ajv": "8.20.0",
+    "better-sqlite3": "13.0.3",
+    "commander": "15.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "9.6.0",
+    "@types/node": "24.10.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}

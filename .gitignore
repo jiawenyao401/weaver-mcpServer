@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.cache/
+artifacts/
+npm-shrinkwrap.json
+*.tgz
+.env
+.env.*
+!.env.example
+*.sqlite*
+.DS_Store
+.idea/
+data/

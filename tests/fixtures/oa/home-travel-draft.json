@@ -1,0 +1,293 @@
+{
+  "fixtureVersion": 1,
+  "kind": "source-derived",
+  "liveCapture": false,
+  "samplesDispatchable": false,
+  "sourceCommit": "e5ece871ea88789e4dc5779931810244beb117bb",
+  "sources": [
+    { "path": "apps/cli/src/oa_cli/home_travel.py", "sha256": "a8d3353c2e11c58bafe249251ec4b7672c0c6594c810ffaaf8da0b4d9b1442f2" },
+    { "path": "docs/reference/cli/home-travel.md", "sha256": "6a826bb34d88d99575476654c6dee1c689a0124841e91801eae3dfc9b8b45736" },
+    { "path": "skill/oa/oa-home-travel-expense/SKILL.md", "sha256": "ae19045ccc8ebcf9709aa7da44310f616c63bcef93d5a93d040324f1a5a7e5b3" },
+    { "path": "skill/oa/oa-home-travel-expense/references/schema.md", "sha256": "b5f1b52129e09bcb97ac14ce08f36ea225bd9e2c6bf9aad098f1e4347e8d08d8" },
+    { "path": "skill/oa/oa-home-travel-expense/references/form-data.md", "sha256": "cc98284b209945a35bf2526eacab83af2e1bfa9f4dca0d6e5fde5dbcf384bdcf" },
+    { "path": "skill/oa/oa-home-travel-expense/references/policy.md", "sha256": "44c8f9b663a07f4bb670b02959ffacd41867b5c5a952c1b6ffa2540edccce2b7" },
+    { "path": "apps/cli/src/oa_cli/draft_flow.py", "sha256": "e637c47cdaf892f4ad12993d6e1fa2232252b8d23ddc5031c7d596b83d868a87" },
+    { "path": "apps/cli/src/oa_cli/travel_expense.py", "sha256": "c884adbafecb5228990dc110246601916ecb4e0f84c75004223655b808fd0062" },
+    { "path": "apps/cli/src/oa_cli/draft_verification.py", "sha256": "cf992b8ecf6f39659b49c1b9aeaf4ae6016e3b987494bc56dedd521c812f711c" },
+    { "path": "apps/cli/src/oa_cli/intake_normalize.py", "sha256": "64744626edc99b0e400567aaf8542b3ffb46307b142afe72865a68ac5aeda7c0" },
+    { "path": "skill/common/oa-shared/references/city-options.json", "sha256": "71c6ecf1773f32cab7303de8acb4718b3458e8f9eba7dbbab4d07c7c03b2e73d" }
+  ],
+  "historicalFixture": {
+    "path": "tests/fixtures/oa/home-travel-expense.json",
+    "sha256": "abb1eeb2e2773b0dc7c076a002afec488f4d2035364242b19564c63baa72b9ae",
+    "preserveOriginal": true
+  },
+  "template": {
+    "candidateOnly": true,
+    "verifiedForWrite": false,
+    "name": "往返居住地费用报销",
+    "workflowId": "1290510326722355255",
+    "formId": "1253331513746121491",
+    "module": "workflow",
+    "operation": "oa.expense.home.draft",
+    "configurationBinding": "homeTravelExpense",
+    "sourceFieldCount": 29,
+    "observedMetadataReport": "docs/reports/home-live-contract.json",
+    "observedFieldCount": 37,
+    "fieldMappings": {
+      "applicant": { "fieldId": "1253331513746121564", "dataKey": "sqr", "componentKey": "Employee", "subFormId": "-1" },
+      "applicationDate": { "fieldId": "1253331513746121566", "dataKey": "sqrq", "componentKey": "DateComponent", "subFormId": "-1" },
+      "reason": { "fieldId": "1253331513746121567", "dataKey": "ccsy", "componentKey": "Text", "subFormId": "-1" },
+      "attachments": { "fieldId": "1253331513746121569", "dataKey": "fj", "componentKey": "FileComponent", "subFormId": "-1" },
+      "reimbursee": { "fieldId": "1253331513746121586", "dataKey": "ccr", "componentKey": "Employee", "subFormId": "1253331513746121563" },
+      "pending": { "fieldId": "1253331513746121585", "dataKey": "tssm", "componentKey": "Text", "subFormId": "1253331513746121563" },
+      "origin": { "fieldId": "1253331513746121572", "dataKey": "cfdd", "componentKey": "City", "subFormId": "1253331513746121563" },
+      "destination": { "fieldId": "1253331513746121573", "dataKey": "dddd", "componentKey": "City", "subFormId": "1253331513746121563" },
+      "residence": { "fieldId": "1290510429809958913", "dataKey": "jzd", "componentKey": "City", "subFormId": "1253331513746121563" },
+      "departureTime": { "fieldId": "1253331513746121571", "dataKey": "cfsj", "componentKey": "DateComponent", "subFormId": "1253331513746121563" },
+      "arrivalTime": { "fieldId": "1253331513746121574", "dataKey": "ddsj", "componentKey": "DateComponent", "subFormId": "1253331513746121563" },
+      "transport": { "fieldId": "1253331513746121575", "dataKey": "jtgj", "componentKey": "Text", "subFormId": "1253331513746121563" },
+      "documentCount": { "fieldId": "1253331513746121578", "dataKey": "djzs", "componentKey": "NumberComponent", "subFormId": "1253331513746121563" }
+    },
+    "observedButNotWritableInThisContract": [
+      { "fieldId": "1253331513746121582", "dataKey": "zsf", "componentKey": "Money", "subFormId": "1253331513746121563" }
+    ]
+  },
+  "metadata": {
+    "formId": "1253331513746121491",
+    "evidence": "docs/reports/home-live-contract.json, fields phase only; actor and business data are excluded",
+    "fields": [
+      { "fieldId": "1253332209522434053", "dataKey": "khyx", "componentKey": "Text", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1253332209522434054", "dataKey": "yxzh", "componentKey": "Text", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1253331513746121568", "dataKey": "skzhxx", "componentKey": "Text", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1257760286414651393", "dataKey": "yscdzt", "componentKey": "Text", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1257760286414651394", "dataKey": "yskm", "componentKey": "RelateBrowser", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1253331513746121582", "dataKey": "zsf", "componentKey": "Money", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1310208958164459525", "dataKey": "fjml", "componentKey": "Select", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1253331513746121573", "dataKey": "dddd", "componentKey": "City", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1253331513746121564", "dataKey": "sqr", "componentKey": "Employee", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1253331513746121565", "dataKey": "sqbm", "componentKey": "Department", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1253331513746121566", "dataKey": "sqrq", "componentKey": "DateComponent", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1253331513746121567", "dataKey": "ccsy", "componentKey": "Text", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1261546892588630022", "dataKey": "sqdw", "componentKey": "Subcompany", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1290510429809958913", "dataKey": "jzd", "componentKey": "City", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1261538324246315034", "dataKey": "fysm", "componentKey": "Text", "required": false, "deleted": false, "subFormId": "1261538251147984898" },
+      { "fieldId": "1271869477153382401", "dataKey": "sbje", "componentKey": "Money", "required": false, "deleted": false, "subFormId": "1261538251147984898" },
+      { "fieldId": "1253331513746121584", "dataKey": "hj", "componentKey": "Money", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1253331513746121585", "dataKey": "tssm", "componentKey": "Text", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1253331513746121586", "dataKey": "ccr", "componentKey": "Employee", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1261538251147984899", "dataKey": "scfp", "componentKey": "EinvoiceComponent", "required": false, "deleted": false, "subFormId": "1261538251147984898" },
+      { "fieldId": "1261538251147984900", "dataKey": "fprq", "componentKey": "DateComponent", "required": false, "deleted": false, "subFormId": "1261538251147984898" },
+      { "fieldId": "1261538251147984901", "dataKey": "fpje", "componentKey": "Money", "required": false, "deleted": false, "subFormId": "1261538251147984898" },
+      { "fieldId": "1298216086608240642", "dataKey": "gmf", "componentKey": "Text", "required": false, "deleted": false, "subFormId": "1261538251147984898" },
+      { "fieldId": "1266387299376275466", "dataKey": "skr", "componentKey": "Text", "required": false, "deleted": false, "subFormId": "1266387299376275465" },
+      { "fieldId": "1266387299376275467", "dataKey": "khyx", "componentKey": "Text", "required": false, "deleted": false, "subFormId": "1266387299376275465" },
+      { "fieldId": "1253331513746121569", "dataKey": "fj", "componentKey": "FileComponent", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1253331513746121570", "dataKey": "bxze", "componentKey": "Money", "required": false, "deleted": false, "subFormId": "-1" },
+      { "fieldId": "1253331513746121571", "dataKey": "cfsj", "componentKey": "DateComponent", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1253331513746121578", "dataKey": "djzs", "componentKey": "NumberComponent", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1253331513746121579", "dataKey": "je", "componentKey": "Money", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1253331513746121583", "dataKey": "qtje", "componentKey": "Money", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1273440683525996545", "dataKey": "fj", "componentKey": "FileComponent", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1266387299376275468", "dataKey": "yxzh", "componentKey": "Text", "required": false, "deleted": false, "subFormId": "1266387299376275465" },
+      { "fieldId": "1266387299376275469", "dataKey": "fkje", "componentKey": "Money", "required": false, "deleted": false, "subFormId": "1266387299376275465" },
+      { "fieldId": "1253331513746121572", "dataKey": "cfdd", "componentKey": "City", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1253331513746121574", "dataKey": "ddsj", "componentKey": "DateComponent", "required": false, "deleted": false, "subFormId": "1253331513746121563" },
+      { "fieldId": "1253331513746121575", "dataKey": "jtgj", "componentKey": "Text", "required": false, "deleted": false, "subFormId": "1253331513746121563" }
+    ]
+  },
+  "notes": [
+    "Workflow, form and field IDs represent source or read-only metadata. City ID/label pairs are fixed source-catalog candidates, not proof of live-profile validity. Every actor, file, request, row, material path and business fact in the examples is fictional.",
+    "The original full-expense fixture is preserved. This fixture does not prove creation permission, workflow/form reference binding, ownership, invoice eligibility or any production write.",
+    "City option IDs represent country, province and city from one record. A residence is not automatically the ticket destination, including the return row.",
+    "Both invoice and support materials below are ordinary PDF attachments. There is no OCR, invoice entity ID, finance, bank, lodging, subsidy or submit payload.",
+    "The synthetic flowStatus code 6 is not a production-state acceptance rule; request IDs stay exact decimal strings even above Number.MAX_SAFE_INTEGER.",
+    "Protocol examples illustrate shape and readback equality. Text rendering is supplied by the operation source and must stay within its validated limits."
+  ],
+  "input": {
+    "expenseType": "home-travel",
+    "mode": "incomplete",
+    "reimburseeName": "样例报销人乙",
+    "applicationDate": "2026-01-08",
+    "reason": "样例往返居住地报销",
+    "trips": [
+      {
+        "origin": { "optionId": "691955639858126848,691956554887487506,691956554887487508", "content": "中国/四川省/成都市" },
+        "destination": { "optionId": "691955639858126848,691956413153566728,691956421651226644", "content": "中国/广东省/深圳市" },
+        "residence": { "optionId": "691955639858126848,691956413153566728,691956421651226644", "content": "中国/广东省/深圳市" },
+        "departureTime": "2026-01-05 09",
+        "arrivalTime": "2026-01-05 12",
+        "transport": "火车",
+        "documentCount": 1,
+        "note": "样例第一段"
+      },
+      {
+        "origin": { "optionId": "691955639858126848,691956413153566728,691956421651226644", "content": "中国/广东省/深圳市" },
+        "destination": { "optionId": "691955639858126848,691956554887487506,691956554887487508", "content": "中国/四川省/成都市" },
+        "residence": { "optionId": "691955639858126848,691956413153566728,691956421651226644", "content": "中国/广东省/深圳市" },
+        "departureTime": "2026-01-07 14",
+        "arrivalTime": "2026-01-07 17",
+        "transport": "火车",
+        "documentCount": 1,
+        "note": "样例第二段"
+      }
+    ],
+    "materials": [
+      { "path": "/FIXTURE_NOT_A_REAL_PATH/home-outbound.pdf", "kind": "support" },
+      { "path": "/FIXTURE_NOT_A_REAL_PATH/home-return.pdf", "kind": "invoice" }
+    ]
+  },
+  "resolvedIdentities": {
+    "operatorId": "90001",
+    "reimburseeId": "90002",
+    "operatorIsApplicant": true,
+    "resolvedFromCurrentConnectionAndExactPersonQuery": true,
+    "fictional": true
+  },
+  "rejectedCityOptions": [
+    { "reason": "syntactically valid but absent from fixed source catalog", "value": { "optionId": "90014,90015,90016", "content": "示例国/示例省/示例市甲" } },
+    { "reason": "known IDs paired with a different city label", "value": { "optionId": "691955639858126848,691956554887487506,691956554887487508", "content": "中国/广东省/深圳市" } }
+  ],
+  "cases": [
+    {
+      "name": "ordinary-support-upload",
+      "request": {
+        "method": "POST",
+        "path": "/api/file/v2/common/upload",
+        "query": { "access_token": "FIXTURE_ACCESS_TOKEN" },
+        "headers": { "tenantKey": "FIXTURE_TENANT" },
+        "multipart": {
+          "module": "document", "name": "home-outbound.pdf", "userid": "90001",
+          "file": { "filename": "home-outbound.pdf", "contentType": "application/pdf", "fixtureOnly": true }
+        }
+      },
+      "response": { "httpStatus": 200, "body": { "message": { "errcode": "0", "errmsg": "success" }, "data": { "fileid": "90013", "name": "home-outbound.pdf", "extName": "pdf" } } }
+    },
+    {
+      "name": "invoice-material-remains-ordinary-attachment",
+      "request": {
+        "method": "POST",
+        "path": "/api/file/v2/common/upload",
+        "query": { "access_token": "FIXTURE_ACCESS_TOKEN" },
+        "headers": { "tenantKey": "FIXTURE_TENANT" },
+        "multipart": {
+          "module": "document", "name": "home-return.pdf", "userid": "90001",
+          "file": { "filename": "home-return.pdf", "contentType": "application/pdf", "fixtureOnly": true }
+        }
+      },
+      "response": { "httpStatus": 200, "body": { "message": { "errcode": "0", "errmsg": "success" }, "data": { "fileid": "90019", "name": "home-return.pdf", "extName": "pdf" } } }
+    },
+    {
+      "name": "create-two-row-incomplete-draft-once",
+      "request": {
+        "method": "POST",
+        "path": "/api/workflow/core/paService/v1/doCreateRequest",
+        "query": { "access_token": "FIXTURE_ACCESS_TOKEN" },
+        "json": {
+          "userid": 90001,
+          "workflowId": "1290510326722355255",
+          "isnextflow": 0,
+          "isNewFormData": true,
+          "formData": {
+            "formId": "1253331513746121491",
+            "module": "workflow",
+            "dataDetails": [
+              { "fieldId": "1253331513746121564", "dataOptions": [{ "optionId": "90001" }] },
+              { "fieldId": "1253331513746121566", "content": "2026-01-08" },
+              { "fieldId": "1253331513746121567", "content": "样例往返居住地报销" },
+              { "fieldId": "1253331513746121569", "dataOptions": [{ "optionId": "90013" }, { "optionId": "90019" }] },
+              { "fieldId": "1253331513746121586", "dataIndex": 1, "dataOptions": [{ "optionId": "90002" }] },
+              { "fieldId": "1253331513746121572", "dataIndex": 1, "dataOptions": [{ "optionId": "691955639858126848,691956554887487506,691956554887487508", "content": "中国/四川省/成都市" }] },
+              { "fieldId": "1253331513746121573", "dataIndex": 1, "dataOptions": [{ "optionId": "691955639858126848,691956413153566728,691956421651226644", "content": "中国/广东省/深圳市" }] },
+              { "fieldId": "1290510429809958913", "dataIndex": 1, "dataOptions": [{ "optionId": "691955639858126848,691956413153566728,691956421651226644", "content": "中国/广东省/深圳市" }] },
+              { "fieldId": "1253331513746121571", "dataIndex": 1, "content": "2026-01-05 09" },
+              { "fieldId": "1253331513746121574", "dataIndex": 1, "content": "2026-01-05 12" },
+              { "fieldId": "1253331513746121575", "dataIndex": 1, "content": "火车" },
+              { "fieldId": "1253331513746121578", "dataIndex": 1, "content": "1" },
+              { "fieldId": "1253331513746121585", "dataIndex": 1, "content": "样例第一段；金额、票据资格及收款信息待核实；不完整草稿，不得提交" },
+              { "fieldId": "1253331513746121586", "dataIndex": 2, "dataOptions": [{ "optionId": "90002" }] },
+              { "fieldId": "1253331513746121572", "dataIndex": 2, "dataOptions": [{ "optionId": "691955639858126848,691956413153566728,691956421651226644", "content": "中国/广东省/深圳市" }] },
+              { "fieldId": "1253331513746121573", "dataIndex": 2, "dataOptions": [{ "optionId": "691955639858126848,691956554887487506,691956554887487508", "content": "中国/四川省/成都市" }] },
+              { "fieldId": "1290510429809958913", "dataIndex": 2, "dataOptions": [{ "optionId": "691955639858126848,691956413153566728,691956421651226644", "content": "中国/广东省/深圳市" }] },
+              { "fieldId": "1253331513746121571", "dataIndex": 2, "content": "2026-01-07 14" },
+              { "fieldId": "1253331513746121574", "dataIndex": 2, "content": "2026-01-07 17" },
+              { "fieldId": "1253331513746121575", "dataIndex": 2, "content": "火车" },
+              { "fieldId": "1253331513746121578", "dataIndex": 2, "content": "1" },
+              { "fieldId": "1253331513746121585", "dataIndex": 2, "content": "样例第二段；金额、票据资格及收款信息待核实；不完整草稿，不得提交" }
+            ]
+          }
+        }
+      },
+      "response": { "httpStatus": 200, "body": { "message": { "errcode": "0", "errmsg": "success", "requestId": "9007199254740995" } } }
+    },
+    {
+      "name": "read-back-same-draft-and-all-known-facts",
+      "request": {
+        "method": "GET",
+        "path": "/api/fna/workflow/core/paService/v1/getWorkflowRequest",
+        "query": { "access_token": "FIXTURE_ACCESS_TOKEN", "userid": "90001", "requestId": "9007199254740995" }
+      },
+      "response": {
+        "httpStatus": 200,
+        "body": {
+          "message": { "errcode": "0", "errmsg": "success" },
+          "data": {
+            "workflowBaseInfo": {
+              "requestId": "9007199254740995", "workflowId": "1290510326722355255", "userId": "90001",
+              "flowStatus": { "code": "6", "desc": "待提交" }
+            },
+            "workflowRequestLogs": [],
+            "formData": {
+              "form": { "id": "1253331513746121491" },
+              "module": "workflow",
+              "dataDetails": [
+                { "fieldId": "1253331513746121564", "dataOptions": [{ "optionId": "90001", "content": "样例操作者甲" }] },
+                { "fieldId": "1253331513746121566", "content": "2026-01-08" },
+                { "fieldId": "1253331513746121567", "content": "样例往返居住地报销" },
+                { "fieldId": "1253331513746121569", "dataOptions": [{ "optionId": "90013" }, { "optionId": "90019" }] },
+                { "fieldId": "1253331513746121586", "dataIndex": 1, "rowId": "90031", "subFormId": "1253331513746121563", "dataOptions": [{ "optionId": "90002", "content": "样例报销人乙" }] },
+                { "fieldId": "1253331513746121572", "dataIndex": 1, "rowId": "90031", "subFormId": "1253331513746121563", "dataOptions": [{ "optionId": "691955639858126848,691956554887487506,691956554887487508", "content": "中国/四川省/成都市" }] },
+                { "fieldId": "1253331513746121573", "dataIndex": 1, "rowId": "90031", "subFormId": "1253331513746121563", "dataOptions": [{ "optionId": "691955639858126848,691956413153566728,691956421651226644", "content": "中国/广东省/深圳市" }] },
+                { "fieldId": "1290510429809958913", "dataIndex": 1, "rowId": "90031", "subFormId": "1253331513746121563", "dataOptions": [{ "optionId": "691955639858126848,691956413153566728,691956421651226644", "content": "中国/广东省/深圳市" }] },
+                { "fieldId": "1253331513746121571", "dataIndex": 1, "rowId": "90031", "subFormId": "1253331513746121563", "content": "2026-01-05 09" },
+                { "fieldId": "1253331513746121574", "dataIndex": 1, "rowId": "90031", "subFormId": "1253331513746121563", "content": "2026-01-05 12" },
+                { "fieldId": "1253331513746121575", "dataIndex": 1, "rowId": "90031", "subFormId": "1253331513746121563", "content": "火车" },
+                { "fieldId": "1253331513746121578", "dataIndex": 1, "rowId": "90031", "subFormId": "1253331513746121563", "content": "1" },
+                { "fieldId": "1253331513746121585", "dataIndex": 1, "rowId": "90031", "subFormId": "1253331513746121563", "content": "样例第一段；金额、票据资格及收款信息待核实；不完整草稿，不得提交" },
+                { "fieldId": "1253331513746121586", "dataIndex": 2, "rowId": "90032", "subFormId": "1253331513746121563", "dataOptions": [{ "optionId": "90002", "content": "样例报销人乙" }] },
+                { "fieldId": "1253331513746121572", "dataIndex": 2, "rowId": "90032", "subFormId": "1253331513746121563", "dataOptions": [{ "optionId": "691955639858126848,691956413153566728,691956421651226644", "content": "中国/广东省/深圳市" }] },
+                { "fieldId": "1253331513746121573", "dataIndex": 2, "rowId": "90032", "subFormId": "1253331513746121563", "dataOptions": [{ "optionId": "691955639858126848,691956554887487506,691956554887487508", "content": "中国/四川省/成都市" }] },
+                { "fieldId": "1290510429809958913", "dataIndex": 2, "rowId": "90032", "subFormId": "1253331513746121563", "dataOptions": [{ "optionId": "691955639858126848,691956413153566728,691956421651226644", "content": "中国/广东省/深圳市" }] },
+                { "fieldId": "1253331513746121571", "dataIndex": 2, "rowId": "90032", "subFormId": "1253331513746121563", "content": "2026-01-07 14" },
+                { "fieldId": "1253331513746121574", "dataIndex": 2, "rowId": "90032", "subFormId": "1253331513746121563", "content": "2026-01-07 17" },
+                { "fieldId": "1253331513746121575", "dataIndex": 2, "rowId": "90032", "subFormId": "1253331513746121563", "content": "火车" },
+                { "fieldId": "1253331513746121578", "dataIndex": 2, "rowId": "90032", "subFormId": "1253331513746121563", "content": "1" },
+                { "fieldId": "1253331513746121585", "dataIndex": 2, "rowId": "90032", "subFormId": "1253331513746121563", "content": "样例第二段；金额、票据资格及收款信息待核实；不完整草稿，不得提交" }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "expectations": {
+    "businessComplete": false,
+    "explicitDocumentCountZeroIsRetained": true,
+    "omittedDocumentCountDoesNotDefaultToOne": true,
+    "ordinaryAttachmentUploads": 2,
+    "createRequests": 1,
+    "postCreateSaveRequests": 0,
+    "invoiceEntityWrites": 0,
+    "submitRequests": 0,
+    "readbackMustKeepOperatorAndApplicant": "90001",
+    "readbackMustKeepReimburseeOnEveryTrip": "90002",
+    "residenceDoesNotSwapOnReturn": true,
+    "rejectChangesTo": ["requestId", "workflowId", "formId", "applicant", "reimbursee", "city optionId or content", "known hours", "documentCount", "notes", "attachment set", "trip count"],
+    "rejectAdditionalNonblankBusinessFields": ["amount", "bank", "lodging", "invoice entity", "unplanned transport row"],
+    "mustRejectInput": ["expenseType other than home-travel", "operator or environment override", "requestId or uploaded ID injection", "unknown city encoding", "invalid date or hour", "arrival before departure", "noninteger or negative documentCount", "oversize rendered text", "finance or bank fields", "ambiguous reimbursee"],
+    "uncertainResultMustNotReplay": ["upload response lost", "create response lost", "cancel after dispatch", "readback mismatch", "state persistence failed"],
+    "sameKeyAndInputReturnsRecordedExecution": true,
+    "sameKeyWithChangedInputOrMaterialIsConflict": true,
+    "priorTravelExecutionMustNotApplyAsHome": true
+  }
+}
